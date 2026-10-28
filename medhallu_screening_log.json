@@ -28,5 +28,105 @@
     "decision": "candidate",
     "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
     "label_concern": ""
+  },
+  "pqa_artificial:624": {
+    "source_subset": "pqa_artificial",
+    "source_row": 624,
+    "question": "Is cerebral inflammation an underlying mechanism of early death in Alzheimer 's disease : a 13-year cause-specific multivariate mortality study?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:941": {
+    "source_subset": "pqa_artificial",
+    "source_row": 941,
+    "question": "Are older patients still under-represented in clinical trials of Alzheimer 's disease?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:1011": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1011,
+    "question": "Does trans-pQTL study identify immune crosstalk between Parkinson and Alzheimer loci?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:1053": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1053,
+    "question": "Are white matter hyperintensities more highly associated with preclinical Alzheimer 's disease than imaging and cognitive markers of neurodegeneration?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:1462": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1462,
+    "question": "Are myeloid microvesicles in cerebrospinal fluid associated with myelin damage and neuronal loss in mild cognitive impairment and Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:1569": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1569,
+    "question": "Do quantitative EEG markers relate to Alzheimer 's disease severity in the Prospective Dementia Registry Austria ( PRODEM )?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:2243": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2243,
+    "question": "Do amyloid and APOE ε4 interact to influence short-term decline in preclinical Alzheimer disease?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:2395": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2395,
+    "question": "Do public-private partnerships improve health outcomes in individuals with early stage Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:2886": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2886,
+    "question": "Does apolipoprotein E-dependent accumulation of Alzheimer disease-related lesions begin in middle age?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:3180": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3180,
+    "question": "Do serotoninergic antidepressants positively affect platelet ADAM10 expression in patients with Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
   }
 }
