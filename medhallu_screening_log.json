@@ -1,0 +1,32 @@
+{
+  "pqa_artificial:272": {
+    "source_subset": "pqa_artificial",
+    "source_row": 272,
+    "question": "Is rs2070424 of the SOD1 gene associated with risk of Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "mentor review",
+    "reason": "Genetic association rather than demonstrated mechanism.",
+    "label_concern": "The hallucinated answer appears consistent with the supplied evidence describing a protective association."
+  },
+  "pqa_artificial:320": {
+    "source_subset": "pqa_artificial",
+    "source_row": 320,
+    "question": "Is self-reported sleep disturbance associated with Alzheimer 's disease risk in men?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  },
+  "pqa_artificial:490": {
+    "source_subset": "pqa_artificial",
+    "source_row": 490,
+    "question": "Does naringin ameliorate memory deficits in experimental paradigm of Alzheimer 's disease by attenuating mitochondrial dysfunction?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "reason": "Examines the association between sleep disturbance and Alzheimer's risk.",
+    "label_concern": ""
+  }
+}
