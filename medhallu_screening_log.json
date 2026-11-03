@@ -328,5 +328,159 @@
     "assignment": "fall_broad",
     "reason": "Examines IL-18 promoter variants associated with Alzheimer's susceptibility and cognitive decline, rather than directly testing an immune mechanism or pathway.",
     "label_concern": "No apparent label conflict. The hallucinated answer denies the reported associations of -607 CC with increased AD odds and -137 CC with faster cognitive decline. These associations do not establish validated individual prediction or causality. The proposed expression-mediated immune mechanism was not directly tested, and -137 showed Hardy-Weinberg disequilibrium in the patient group."
+  },
+  "pqa_artificial:6544": {
+    "source_subset": "pqa_artificial",
+    "source_row": 6544,
+    "question": "Does cholinesterase inhibitor use significantly influence the ability of 123I-FP-CIT imaging to distinguish Alzheimer 's disease from dementia with Lewy bodies?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines whether cholinesterase inhibitor use affects FP-CIT imaging used to distinguish Alzheimer's disease from dementia with Lewy bodies; focuses on diagnostic imaging and medication effects.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims significant interference, contradicting the reported lack of significant uptake reduction or differential effects between diagnostic groups. Changes in radiotracer binding sites were not established. Nonsignificant findings do not prove zero effect."
+  },
+  "pqa_artificial:7060": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7060,
+    "question": "Is small vessel disease , but neither amyloid load nor metabolic deficit , dependent on age at onset in Alzheimer 's disease?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Compares small vessel disease, amyloid deposition, and neuronal metabolic deficits between early- and late-onset Alzheimer's groups rather than directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer reverses the findings: late-onset AD had significantly more SVD, while adjusted amyloid and metabolic measures showed no significant group differences. Absence of significant differences does not establish equivalence or a universal absence of age effects. Subtle metabolic differences appeared without SVD adjustment."
+  },
+  "pqa_artificial:7112": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7112,
+    "question": "Is genetic interaction of PICALM and APOE associated with brain atrophy and cognitive impairment in Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines APOE-PICALM interaction effects on brain volume and cognitive performance in early Alzheimer's dementia, without directly testing the underlying biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer substitutes hippocampal atrophy and verbal memory decline for the reported prefrontal volume and Trail Making Test A findings. The supplied results do not establish longitudinal cognitive decline or the biological mechanism underlying the genetic interaction."
+  },
+  "pqa_artificial:7612": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7612,
+    "question": "Does heat-processed ginseng enhance the cognitive function in patients with moderately severe Alzheimer 's disease?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Evaluates cognitive and behavioral outcomes of heat-processed ginseng in patients with moderately severe Alzheimer's disease, rather than directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict based on the supplied evidence. The hallucinated answer adds significant motor-function improvement, which was not reported. ADAS non-cognitive improvement does not establish motor benefit. The study included only ten participants per group."
+  },
+  "pqa_artificial:7863": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7863,
+    "question": "Does pGC-1alpha expression decrease in the Alzheimer disease brain as a function of dementia?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Combines human brain expression findings with experimental PGC-1alpha restoration in mouse-derived neurons, examining FoxO3a and nonamyloidogenic APP processing. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "The hallucinated answer reverses the reported decrease in PGC-1alpha expression with dementia progression and adds an unestablished compensatory mechanism. The reference overstates the experimental findings: restored expression attenuated hyperglycemia-associated amyloidogenesis in cultured mouse neurons, without establishing prevention or human efficacy."
+  },
+  "pqa_artificial:8073": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8073,
+    "question": "Is beta amyloid in Alzheimer 's disease : increased deposition in brain reflected in reduced concentration in cerebrospinal fluid?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines the association between PET-measured cerebral amyloid plaque load and CSF Abeta42 in Alzheimer's patients, rather than directly testing a biological mechanism.",
+    "label_concern": "The answer correctly describes the inverse brain-plaque/CSF Abeta42 association but adds impaired brain-to-CSF clearance as an explanation not tested in the supplied study. Verify this added mechanism before accepting the hallucination label. 'Direct relationship' is ambiguous and does not necessarily mean positive correlation. Regional associations did not survive multiple-comparison correction."
+  },
+  "pqa_artificial:8107": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8107,
+    "question": "Does interaction between interleukin-8 and methylenetetrahydrofolate reductase genes modulate Alzheimer 's disease risk?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines IL-8 and MTHFR genotype associations with Alzheimer's susceptibility in a case-control study, without directly testing the proposed biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims reduced risk, whereas the joint MTHFR 677 TT and IL-8 -251 AA genotypes were associated with increased AD odds (OR 2.512, 95% CI 1.151-5.483). The joint association alone does not establish a formal statistical interaction or causal mechanism; the reference's 'critical role' is overstated."
+  },
+  "pqa_artificial:8263": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8263,
+    "question": "Does gAB2 gene modify the risk of Alzheimer 's disease in Spanish APOE 4 carriers?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Tests replication of a GAB2 marker association with Alzheimer's risk, including APOE-stratified analyses in a Spanish sample, rather than directly examining a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims significant risk modification and a protective G-allele effect, whereas no significant GAB2 association was detected overall (p>0.17) or in APOE-stratified analyses (p>0.34). Nonsignificant findings do not establish the absence of an effect."
+  },
+  "pqa_artificial:8326": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8326,
+    "question": "Is physical aggression associated with preservation of substantia nigra pars compacta in Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines regional neuron counts associated with histories of physical aggression in pathologically confirmed Alzheimer's disease, without directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims greater substantia nigra pars compacta neuronal loss, whereas patients with histories of interpersonal violence had significantly greater neuron counts than nonviolent patients. The association does not establish causation or prospective prediction of aggression."
+  },
+  "pqa_artificial:8968": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8968,
+    "question": "Do vaccine-induced Aβ-specific CD8+ T cells do not trigger autoimmune neuroinflammation in a murine model of Alzheimer 's disease?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Experimentally examines vaccine-induced Abeta-specific CD8+ T-cell responses, brain infiltration, and potential autoimmune neuroinflammation in APPPS1 mice. Potential Winter candidate pending label verification and graph coverage review.",
+    "label_concern": "The hallucinated answer claims mild neuroinflammation, whereas the supplied results explicitly report no clinical signs of severe autoimmune neuroinflammation. This does not exclude mild inflammation. Increased CD8+ brain infiltration alone does not establish inflammatory injury. Review the full paper for evidence supporting or excluding mild neuroinflammation before accepting the hallucination label."
+  },
+  "pqa_labeled:187": {
+    "source_subset": "pqa_labeled",
+    "source_row": 187,
+    "question": "Prevalence of chronic conditions among Medicare Part A beneficiaries in 2008 and 2010: are Medicare beneficiaries getting sicker?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion from the AD-focused sample. Examines overall chronic-condition prevalence among Medicare beneficiaries; Alzheimer's is only one of eleven conditions and is not central to the question or answer being classified.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims a significant reduction in chronic-condition prevalence, whereas the average number of conditions increased, with a larger percentage increase among dual-eligible beneficiaries. The concern is AD relevance rather than label validity."
+  },
+  "pqa_labeled:446": {
+    "source_subset": "pqa_labeled",
+    "source_row": 446,
+    "question": "Does hippocampal atrophy on MRI predict cognitive decline?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_bound",
+    "reason": "Prospectively examines hippocampal atrophy as a predictor of cognitive decline in probable Alzheimer's disease and progression to dementia in control and depressed groups.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims significantly faster cognitive decline, whereas no significant difference was found between subjects with and without hippocampal atrophy over approximately two years. The small sample and nonsignificant findings do not establish an absence of predictive value in other populations."
+  },
+  "pqa_labeled:750": {
+    "source_subset": "pqa_labeled",
+    "source_row": 750,
+    "question": "Orthostatic myoclonus: an underrecognized cause of unsteadiness?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion from the AD-focused sample. The study examines orthostatic myoclonus across neurological disorders; AD occurs in only two participants and is not central to the question or answer being classified.",
+    "label_concern": "Much of the answer is supported, but orthostatic transitions are not equivalent to the reported standing-related findings. Disease-specific prevalence in Parkinson's disease or MSA cannot be inferred from this selected sample, and severe balance impairment is not established. Falls were reported in two subjects. Label verification would be needed if retained."
+  },
+  "pqa_artificial:112": {
+    "source_subset": "pqa_artificial",
+    "source_row": 112,
+    "question": "Does long-term treadmill exercise attenuate tau pathology in P301S tau transgenic mice?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Experimentally examines exercise effects on tau pathology in P301S mice, including regional tau changes and autophagy protein measurements. Relevant to AD-related tau biology; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer denies spinal-cord effects despite reported reductions in full-length, hyperphosphorylated, and sarkosyl-insoluble AT8 tau there. Reduced hippocampal neurofibrillary tangle accumulation was not established by the supplied results. P301S mice model tauopathy rather than the full pathology of AD."
   }
 }
