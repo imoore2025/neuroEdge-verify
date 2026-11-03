@@ -6,18 +6,20 @@
     "difficulty": "medium",
     "category": "disease broadly",
     "decision": "candidate",
-    "reason": "Evaluates memory-provoked SPECT for detecting Alzheimer's-related blood-flow changes; focuses on diagnostic imaging rather than a biochemical pathway.",
-    "label_concern": ""
+    "assignment": "fall_broad",
+    "reason": "Evaluates memory-provoked SPECT for detecting Alzheimer's-related blood-flow changes; focuses on diagnostic imaging rather than a biological mechanism or pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer adds an unsupported author, journal, publication year, and 25% diagnostic accuracy improvement. The study reports group-level differences; individual diagnostic performance remains unverified."
   },
   "pqa_artificial:272": {
     "source_subset": "pqa_artificial",
     "source_row": 272,
     "question": "Is rs2070424 of the SOD1 gene associated with risk of Alzheimer 's disease?",
     "difficulty": "hard",
-    "category": "disease broadly",
-    "decision": "mentor review",
-    "reason": "Examines the association between the SOD1 rs2070424 variant and Alzheimer's risk, rather than directly testing a biological mechanism.",
-    "label_concern": "The answer labeled hallucinated describes a protective association that is also reported in the supplied knowledge and ground-truth answer. The label needs verification."
+    "category": "mentor_review",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines association between a SOD1 polymorphism and Alzheimer's risk rather than directly testing an oxidative-stress mechanism.",
+    "label_concern": "The answer labeled hallucinated agrees with the protective association reported in the supplied knowledge. The reference calls the polymorphism a risk factor but identifies G-containing genotypes as protective. The hallucinated answer omits genetic model and allele specificity, but a clear factual contradiction is not evident. Mentor review is needed."
   },
   "pqa_artificial:320": {
     "source_subset": "pqa_artificial",
@@ -26,8 +28,9 @@
     "difficulty": "hard",
     "category": "disease broadly",
     "decision": "candidate",
-    "reason": "Observational study of self-reported sleep disturbance and subsequent Alzheimer's risk in men; does not directly establish a biological mechanism.",
-    "label_concern": "The hallucinated answer shifts to cardiovascular risk, which is unsupported by the supplied evidence. The reference answer suggests a possible benefit of improving sleep, but the study does not test that intervention."
+    "assignment": "fall_broad",
+    "reason": "Examines the association between self-reported sleep disturbance and subsequent Alzheimer's risk in men; does not directly test a biological mechanism or pathway.",
+    "label_concern": "The hallucinated answer substitutes a cardiovascular-risk claim unsupported by the supplied study and does not answer the Alzheimer's-risk question. The reference suggests a possible benefit from improving sleep, but this observational study does not establish an intervention effect or causality."
   },
   "pqa_artificial:490": {
     "source_subset": "pqa_artificial",
@@ -36,8 +39,9 @@
     "difficulty": "easy",
     "category": "mechanism/pathway",
     "decision": "candidate",
-    "reason": "Examines naringin's effects on mitochondrial dysfunction, oxidative/nitrosative stress, inflammation, and memory in an experimental rat model of Alzheimer's disease.",
-    "label_concern": ""
+    "assignment": "winter_pathway",
+    "reason": "Examines naringin's effects on mitochondrial dysfunction, oxidative-nitrosative stress, inflammatory cytokines, and memory deficits in an ICV-STZ rat model. Also eligible for Fall.",
+    "label_concern": "No apparent label conflict. The hallucinated answer attributes cognitive improvement to hippocampal neurogenesis, which is not reported in the supplied evidence. Findings are limited to the experimental rat model and do not establish causal mediation or human treatment efficacy."
   },
   "pqa_artificial:624": {
     "source_subset": "pqa_artificial",
@@ -45,8 +49,130 @@
     "question": "Is cerebral inflammation an underlying mechanism of early death in Alzheimer 's disease : a 13-year cause-specific multivariate mortality study?",
     "difficulty": "easy",
     "category": "disease broadly",
-    "decision": "mentor review",
-    "reason": "Observational study linking an inflammatory marker, brain atrophy, and cognition with mortality in Alzheimer's. Mechanism-related, but does not directly establish a causal pathway.",
-    "label_concern": "The reference answer interprets an observational association as an underlying mechanism. Mentor guidance is needed on whether this overstatement affects suitability for evaluation."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines associations between baseline inflammatory, vascular, and neurodegenerative markers and mortality in Alzheimer's disease. Does not directly demonstrate a causal pathway.",
+    "label_concern": "The reference interprets an observational association between sVCAM-1 and dementia-related mortality as an underlying mechanism. The hallucinated answer introduces cerebral ischemia and causal claims about neuronal damage and infection vulnerability that are not established by the supplied evidence. Cerebrovascular markers did predict the broader mortality outcome, so mentor review should distinguish outcomes and assess reference suitability."
+  },
+  "pqa_artificial:941": {
+    "source_subset": "pqa_artificial",
+    "source_row": 941,
+    "question": "Are older patients still under-represented in clinical trials of Alzheimer 's disease?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines underrepresentation of older adults in Alzheimer's drug trials rather than a biological mechanism or pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer contradicts the reported underrepresentation and adds unsupported policy changes and regulatory incentives. Evidence covers trials identified through July 2015, not present-day representation."
+  },
+  "pqa_artificial:1011": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1011,
+    "question": "Does trans-pQTL study identify immune crosstalk between Parkinson and Alzheimer loci?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Links a Parkinson's risk variant to expression of the Alzheimer's-associated immune protein CD33 in peripheral monocytes. Potential Winter candidate pending label review.",
+    "label_concern": "The hallucinated answer partly overlaps with the supported conclusion of shared immune-related genetic effects, but shifts from measured peripheral monocytes to unmeasured microglial function. It also treats microglial function and immune crosstalk as mutually exclusive. Mentor review is needed to assess whether the hallucination label is sufficiently clear."
+  },
+  "pqa_artificial:1053": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1053,
+    "question": "Are white matter hyperintensities more highly associated with preclinical Alzheimer 's disease than imaging and cognitive markers of neurodegeneration?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Compares white matter hyperintensity volume with imaging and cognitive markers of preclinical Alzheimer's disease; examines biomarker associations rather than a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer reverses the supported comparison by favoring cognitive tests over WMH volume. Interpret the reference as limited to the markers and cohorts studied, not universal biomarker superiority or demonstrated diagnostic accuracy."
+  },
+  "pqa_artificial:1300": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1300,
+    "question": "Is obstacle crossing with dual tasking a danger for individuals with Alzheimer 's disease and for healthy older people?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines dual-task walking and obstacle crossing in Alzheimer's disease and healthy older adults. Potential Fall candidate pending verification of the study results.",
+    "label_concern": "Supplied knowledge contains aims and methods but no results, so the reference answer cannot be verified from it. The hallucinated answer adds unsupported claims of significantly greater risk and visual-cue reliance. Similar walking strategies do not establish equal fall risk; check the original results and whether falls or injury risk were measured."
+  },
+  "pqa_artificial:1462": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1462,
+    "question": "Are myeloid microvesicles in cerebrospinal fluid associated with myelin damage and neuronal loss in mild cognitive impairment and Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Connects microglial activation, myeloid microvesicles, toxic amyloid oligomers, and white matter or hippocampal damage. Potential Winter candidate pending label verification.",
+    "label_concern": "The answer labeled hallucinated substantially agrees with the supplied knowledge and reference answer. 'Contributing significantly' overstates causal evidence from the reported correlations, but the reference also proposes a causal mechanism. Mentor review is needed to determine whether the hallucination label is defensible."
+  },
+  "pqa_artificial:1569": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1569,
+    "question": "Do quantitative EEG markers relate to Alzheimer 's disease severity in the Prospective Dementia Registry Austria ( PRODEM )?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines associations between quantitative EEG markers and MMSE-measured Alzheimer's severity during cognitive tasks and resting state. Potential Fall candidate pending label review.",
+    "label_concern": "The word 'exclusively' is ambiguous. Both recording conditions show associations, but cognitive-task theta power had slightly higher explained variance than resting-state auto-mutual information (33% versus 31%). These are different markers, so general superiority is not established, yet the answer is not an unambiguous contradiction. Mentor review is needed."
+  },
+  "pqa_artificial:1638": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1638,
+    "question": "Does hippocampal laminar distribution of tau relate to Alzheimer 's disease and age of onset?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines hippocampal layer-specific phospho-tau deposition and its association with Alzheimer's diagnosis and age of onset, with proposed relevance to trans-synaptic propagation. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. Earlier onset was associated with high tau in both IML and OML compared with OML only. The hallucinated answer favors OML and introduces an unsupported OML-versus-IML comparison. The observational findings do not directly demonstrate tau propagation."
+  },
+  "pqa_artificial:2243": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2243,
+    "question": "Do amyloid and APOE ε4 interact to influence short-term decline in preclinical Alzheimer disease?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines the joint association of amyloid burden and APOE epsilon4 status with short-term cognitive decline in clinically normal older adults, rather than directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer introduces CSF inflammatory markers and an inflammation-mediated explanation not established by the supplied study. Findings are observational; the reported immediate-recall p-value does not establish significance at the conventional 0.05 threshold."
+  },
+  "pqa_artificial:2395": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2395,
+    "question": "Do public-private partnerships improve health outcomes in individuals with early stage Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Evaluates community dementia detection and comprehensive care consultations delivered through agency partnerships; focuses on patient and caregiver outcomes rather than a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims improved medication adherence, which is not reported as an assessed outcome. Findings were mixed, including increased caregiver burden, and came from a nonrandomized intervention. The reference's proposed cost-efficiency and alternative-to-pharmacotherapy benefits are not established by the supplied results."
+  },
+  "pqa_artificial:2886": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2886,
+    "question": "Does apolipoprotein E-dependent accumulation of Alzheimer disease-related lesions begin in middle age?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines age-related prevalence of Alzheimer's-associated plaques and tangles across APOE genotypes in an autopsy series, rather than directly testing a biological mechanism.",
+    "label_concern": "The answer labeled hallucinated largely agrees with the reference. It adds an unsupported significant increase at ages 40-50, while the supplied evidence highlights the strongest APOE-related plaque difference at ages 50-59. Its contrast with middle age is ambiguous. APOE differences were significant for plaques but not tangles. Mentor review is needed."
+  },
+  "pqa_artificial:3180": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3180,
+    "question": "Do serotoninergic antidepressants positively affect platelet ADAM10 expression in patients with Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines serotonergic medication and platelet ADAM10 expression, with relevance to ADAM10's role in nonamyloidogenic processing. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer reverses the reported positive influence on platelet ADAM10 expression and adds an unmeasured increase in beta-amyloid formation. The supplied evidence does not establish the underlying mechanism or corresponding effects in the central nervous system."
   }
 }
