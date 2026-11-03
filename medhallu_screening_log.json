@@ -174,5 +174,159 @@
     "assignment": "winter_pathway",
     "reason": "Examines serotonergic medication and platelet ADAM10 expression, with relevance to ADAM10's role in nonamyloidogenic processing. Also eligible for Fall; Winter use requires graph coverage review.",
     "label_concern": "No apparent label conflict. The hallucinated answer reverses the reported positive influence on platelet ADAM10 expression and adds an unmeasured increase in beta-amyloid formation. The supplied evidence does not establish the underlying mechanism or corresponding effects in the central nervous system."
+  },
+  "pqa_artificial:3621": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3621,
+    "question": "Does genetic variability in progranulin contribute to risk for clinically diagnosed Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines PGRN genetic variants, including evidence linking specific missense mutations to protein misfolding and degradation, in patients with clinically diagnosed Alzheimer's disease. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer introduces amyloid-beta aggregation and disease progression, neither established by the supplied study. The reference appropriately notes that underlying pathology could be AD, FTLD, or both; clinical AD diagnosis does not resolve that uncertainty."
+  },
+  "pqa_artificial:3660": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3660,
+    "question": "Do amyloid-beta deposits lead to retinal degeneration in a mouse model of Alzheimer disease?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines retinal amyloid deposition, MCP-1 inflammatory signaling, microglial activation, and ganglion cell apoptosis in a transgenic Alzheimer's mouse model. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer substitutes primary photoreceptor degeneration for the reported retinal ganglion cell findings. Primary photoreceptor degeneration is not established by the supplied evidence. Findings are limited to a transgenic mouse model and do not isolate amyloid's causal contribution."
+  },
+  "pqa_artificial:3708": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3708,
+    "question": "Does p50 gating deficit in Alzheimer dementia correlate to frontal neuropsychological function?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines P50 sensory gating deficits and their correlations with executive function and working memory in Alzheimer's disease, rather than directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict. The answer correctly describes the cognitive associations but adds an unsupported Smith et al. (2020) citation and claims reliable prediction of progression and severity. The supplied study reports correlations and proposes potential marker utility without longitudinal predictive validation."
+  },
+  "pqa_artificial:3901": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3901,
+    "question": "Do neural stem cells improve learning and memory in rats with Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines hNGF gene delivery through genetically modified neural stem cells and subsequent cognitive improvement in an okadaic-acid rat model. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer attributes cognitive improvement to unmodified neural stem cells, whereas the supplied results distinguish successful hNGF-expressing cells from unmodified NSCs. Findings are limited to a rat model and do not establish human efficacy or the downstream mechanism."
+  },
+  "pqa_artificial:4795": {
+    "source_subset": "pqa_artificial",
+    "source_row": 4795,
+    "question": "Does subjective memory decline predict greater rates of clinical progression in preclinical Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines subjective memory decline as a predictor of clinical progression in cognitively normal, amyloid-positive older adults. Potential Fall candidate pending label review.",
+    "label_concern": "The answer labeled hallucinated correctly repeats the main finding that high subjective memory decline predicts greater clinical progression. Its claim about combination with depressive symptoms is not established: depression was associated with high SMD, but combined predictive value or an interaction was not reported. Mentor review is needed to assess label clarity."
+  },
+  "pqa_artificial:5004": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5004,
+    "question": "Is cognitive impairment in late-life bipolar disorder associated with Alzheimer 's disease pathological signature in the cerebrospinal fluid?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Compares Alzheimer's CSF biomarker profiles with those in older adults with bipolar disorder and cognitive impairment. Examines biomarker differences rather than directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer claims AD-like elevated P-tau in BD-MCI, whereas reported P-tau was similar to controls and significantly lower than in AD. Absence of the measured AD CSF signature does not establish the absence of all AD-related pathological mechanisms."
+  },
+  "pqa_artificial:5077": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5077,
+    "question": "Is serum apolipoprotein E associated with long-term risk of Alzheimer 's disease : The Rotterdam Study?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines serum apoE as a biomarker of long-term Alzheimer's risk, including adjustment for APOE genotype, rather than directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer correctly states the association's direction but gives an incorrect sample size (7983 versus 1042) and unsupported HR and confidence interval. The genotype-adjusted HR was 1.28 per SD decrease, equivalent to approximately 0.78 per SD increase. A causal protective effect is not established, and added predictive value was limited."
+  },
+  "pqa_artificial:5340": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5340,
+    "question": "Does mRS show abnormalities before symptoms in familial Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines MRS metabolite abnormalities before expected symptom onset in familial Alzheimer's mutation carriers; focuses on early biomarkers rather than directly testing a biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer substitutes structural changes for the metabolic abnormalities measured using MRS. Structural findings are not established by the supplied evidence. The study included seven mutation carriers and six controls, with expected onset estimated from family history."
+  },
+  "pqa_artificial:5375": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5375,
+    "question": "Is poor sleep associated with higher plasma proinflammatory cytokine interleukin-6 and procoagulant marker fibrin D-dimer in older caregivers of people with Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines sleep and inflammatory/coagulation markers in older caregivers of people with Alzheimer's disease. Relevant to the broad caregiving scope, rather than an AD biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer reverses the D-dimer association: lower sleep efficiency was associated with higher D-dimer. Participants were caregivers and controls, not AD patients. Cross-sectional associations do not establish causality; the caregiver-control IL-6 difference reported as p<0.06 does not establish significance at the 0.05 threshold."
+  },
+  "pqa_artificial:5621": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5621,
+    "question": "Are select estrogens within the complex formulation of conjugated equine estrogens ( Premarin ) protective against neurodegenerative insults : implications for a composition of estrogen therapy to promote neuronal function and prevent Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines estrogen-specific protection against amyloid and glutamate insults in cultured neurons, alongside computational estrogen-receptor modeling. Potential Winter candidate pending answer-label review.",
+    "label_concern": "The answer correctly identifies 17alpha-estradiol and equilin as protective against glutamate-induced membrane damage, but adds ERalpha-specific pathway activation and reduced oxidative stress not demonstrated in the supplied evidence. Check the original paper for these mechanistic claims. The reference's proposed clinical benefits were not established in humans."
+  },
+  "pqa_artificial:5762": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5762,
+    "question": "Does a polymorphic variation in the interleukin 1A gene increase brain microglial cell activity in Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines IL-1A genotype and brain microglial load in autopsy-confirmed Alzheimer's disease, including combined genotype findings with APOE epsilon4. Potential Winter candidate pending label verification.",
+    "label_concern": "The answer largely agrees with the reported genotype and microglial-load associations, but attributes them to enhanced IL-1A expression, which was not measured in the supplied methods. Causal mediation and a formal statistical interaction with APOE are not established by the supplied results. Check the original paper to assess whether the added mechanism supports the hallucination label."
+  },
+  "pqa_artificial:5765": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5765,
+    "question": "Does right prosubiculum amyloid plaque density correlate with anosognosia in Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines regional amyloid plaque pathology associated with anosognosia, with proposed relevance to prosubiculum connections involved in self-appraisal. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer changes the supported right-prosubiculum association to the left and adds impaired interhemispheric communication, which was not established. The study supports a regional association, not a demonstrated causal circuit mechanism."
+  },
+  "pqa_artificial:6238": {
+    "source_subset": "pqa_artificial",
+    "source_row": 6238,
+    "question": "Do temporal lobe regions on magnetic resonance imaging identify patients with early Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Evaluates MRI regional volumes as potential markers for distinguishing mildly impaired patients with probable Alzheimer's dementia from healthy controls.",
+    "label_concern": "No apparent label conflict. The hallucinated answer substitutes prediction of future AD onset in mild cognitive impairment for case-control discrimination of existing probable AD. The study included eight patients and seven controls; its 100% sample separation does not establish independently validated diagnostic or prognostic accuracy."
+  },
+  "pqa_artificial:6543": {
+    "source_subset": "pqa_artificial",
+    "source_row": 6543,
+    "question": "Do interleukin 18 gene polymorphisms predict risk and outcome of Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines IL-18 promoter variants associated with Alzheimer's susceptibility and cognitive decline, rather than directly testing an immune mechanism or pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer denies the reported associations of -607 CC with increased AD odds and -137 CC with faster cognitive decline. These associations do not establish validated individual prediction or causality. The proposed expression-mediated immune mechanism was not directly tested, and -137 showed Hardy-Weinberg disequilibrium in the patient group."
   }
 }
