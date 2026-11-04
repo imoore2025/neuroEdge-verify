@@ -669,5 +669,148 @@
     "assignment": "mentor_review",
     "reason": "Directly examines CSF tau and optic nerve structure in AD and healthy participants, but the hallucinated answer substantially agrees with the reported association.",
     "label_concern": "The hallucinated answer correctly describes higher CSF tau being associated with thinner lamina cribrosa and frames its interpretation tentatively. It reverses the proposed biomarker direction relative to the reference, but this alone does not establish a factual error. Neither clinical biomarker application was validated. Only total tau remained significant in the reported multivariate analysis. Preserve original answers pending adjudication."
+  },
+  "pqa_artificial:5739": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5739,
+    "question": "Are plasma levels of amyloid beta-protein 42 increased in women with mild cognitive impairment?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines plasma Abeta42 in amnestic MCI with explicit relevance to preclinical AD and sex differences.",
+    "label_concern": "The reference explicitly proposes a possible explanation rather than demonstrating a mechanism for sex differences in AD incidence. The hallucinated answer attributes elevated Abeta42 to APOE alleles, whereas the supplied study reports independence from APOE genotype. It adds an unverified Jones et al. 2021 citation and an unassessed hormonal comparison. Amnestic MCI does not itself confirm AD pathology."
+  },
+  "pqa_artificial:5815": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5815,
+    "question": "Is ability to perform activities of daily living the main factor affecting quality of life in patients with dementia?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion under the AD-focused scope. Examines HRQoL in a mixed dementia sample without supplied AD-specific results.",
+    "label_concern": "Reported EQ-5D values support lower HRQoL with ADL dependency, but the regression results establishing dependency as the main factor are absent. The hallucinated answer's claim that cognitive decline is primary is also not established by the supplied results. Cross-sectional associations do not establish causal effects. Verify regression findings if reconsidered."
+  },
+  "pqa_artificial:5924": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5924,
+    "question": "Does acute diclofenac treatment attenuate lipopolysaccharide-induced alterations to basic reward behavior and HPA axis activation in rats?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines acute diclofenac effects on LPS-induced anhedonia and neuroendocrine responses, without directly studying AD pathology.",
+    "label_concern": "The hallucinated answer correctly describes behavioral and HPA attenuation but adds enhanced limbic GABAergic neurotransmission not established by the supplied evidence. Neuroimmune effects were not significantly attenuated. The reference's causal localization to the pituitary or above requires verification beyond the reported associations. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:6488": {
+    "source_subset": "pqa_artificial",
+    "source_row": 6488,
+    "question": "Is hippocampal activation in patients with mild cognitive impairment necessary for successful memory encoding?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines memory-encoding activity in MCI with explicit AD relevance, but the supplied results omit the direction of the activation difference and the reference asserts necessity.",
+    "label_concern": "The supplied results identify a hippocampal/MTL intergroup difference without specifying increased or decreased activation. The reference's claim that increased activation is necessary exceeds what an observational fMRI comparison establishes. Its compensatory interpretation is explicitly tentative. The hallucinated answer substitutes deactivation, but source verification is needed before accepting the pair."
+  },
+  "pqa_artificial:7069": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7069,
+    "question": "Is casein kinase II induced polymerization of soluble TDP-43 into filaments inhibited by heat shock proteins?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Examines TDP-43 filament formation relevant to multiple proteinopathies, including AD co-pathology. Requires protein-specific label verification and scope review.",
+    "label_concern": "The hallucinated answer overlaps with the supported finding that HSPs can inhibit TDP-43 polymerization, but adds stabilization through specific post-translational modifications not established in the supplied evidence. The excerpt does not assign inhibition or depolymerization to individual HSPs, while the reference specifically identifies Hsp90. Verify those actions and mechanisms before accepting the pair."
+  },
+  "pqa_artificial:7126": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7126,
+    "question": "Does activation of N-methyl-D-aspartate receptor glycine site temporally ameliorate neuropsychiatric symptoms of Parkinson 's disease with dementia?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Studies sarcosine in Parkinson's disease with dementia; Alzheimer's appears in an assessment-scale name rather than as the investigated diagnosis.",
+    "label_concern": "The hallucinated answer substitutes D-serine for sarcosine, the intervention used in the trial. Improvements occurred at selected visits, with additional findings after excluding advanced patients. The supplied results do not fully establish the reference's claim of no motor or cognitive worsening. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:7615": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7615,
+    "question": "Does hilar GABAergic interneuron activity control spatial learning and memory retrieval?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient direct AD relevance. Tests hippocampal interneuron control of memory in mice without an identified AD model or AD-specific pathology.",
+    "label_concern": "The hallucinated answer reverses the observed impairment of spatial learning and memory retrieval into enhancement. Memory retention and other measured functions were unaffected. The reference's AD implication is tentative and extrapolates from general memory circuitry. Primary exclusion reason is disease scope, not the direction-of-effect label."
+  },
+  "pqa_artificial:7869": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7869,
+    "question": "Does decreased cerebrospinal fluid Abeta ( 42 ) correlate with brain atrophy in cognitively normal elderly?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Directly examines potential preclinical AD biomarkers, but the hallucinated answer substantially overlaps with the reference and reported association.",
+    "label_concern": "Both answers link lower CSF Abeta42 with greater brain atrophy in cognitively normal individuals. The hallucinated answer uses causal wording about brain Abeta accumulation, but the reference also infers aggregation-related toxicity. The supplied correlations do not establish causation or the proposed temporal sequence of biomarker changes. A clear factual distinction between labels is not evident."
+  },
+  "pqa_artificial:7898": {
+    "source_subset": "pqa_artificial",
+    "source_row": 7898,
+    "question": "Is memory performance related to amyloid and tau pathology in the hippocampus?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Directly examines amyloid and tau pathology in relation to memory decline in AD, but the reference overstates causation and the hallucinated answer adds an unsupported ranking.",
+    "label_concern": "The reference describes pathology as an early and late cause of decline, whereas the reported regressions establish associations rather than causation or that temporal distinction. The hallucinated answer minimizes amyloid plaques despite their association with faster memory decline and claims a strongest-correlation ranking not supplied in the results. The phrase 'inversely related to poor memory' also requires clarification from the original paper."
+  },
+  "pqa_artificial:8264": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8264,
+    "question": "Is synapse formation enhanced by oral administration of uridine and DHA , the circulating precursors of brain phosphatides?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Discusses phosphatide precursors and synaptic changes with proposed AD application, but answer overlap, incomplete mechanistic evidence, and clinical-study details require review.",
+    "label_concern": "The hallucinated answer substantially overlaps with the reference's phosphatidylcholine and neurite-outgrowth account. Its description of converting CTP to phosphatidylcholine is imprecise, but not sufficient alone to establish the label. Synergy, membrane-fluidity, and receptor-function claims need verification. The reference includes mechanisms absent from the supplied Knowledge and cites a submitted finding. Normal-rodent results do not establish AD treatment efficacy."
+  },
+  "pqa_artificial:8651": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8651,
+    "question": "Does development of a process to disclose amyloid imaging result to cognitively normal older adult research participants?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Develops amyloid PET disclosure procedures for cognitively normal participants in AD prevention research, directly relevant to the broad Fall scope.",
+    "label_concern": "No apparent label conflict. The recommended disclosure was in person, followed by telephone contact and ongoing mood monitoring. The hallucinated answer substitutes a telehealth-based disclosure protocol and adds cognitive monitoring not established by the supplied recommendations. This consensus study developed a process rather than demonstrating its safety or effectiveness."
+  },
+  "pqa_artificial:8804": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8804,
+    "question": "Does loss of Bace1 in mice alter the severity of caerulein induced pancreatitis?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines Bace1 deletion in experimental pancreatitis; an AD-related protein alone does not make the investigated outcome AD-specific.",
+    "label_concern": "The hallucinated answer claims significantly exacerbated pancreatitis, whereas knockout and wild-type mice had comparable reported severity. Bace2 overactivation and inflammatory mediation were not established. The reference frames Bace2 compensation as hypothetical. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:8834": {
+    "source_subset": "pqa_artificial",
+    "source_row": 8834,
+    "question": "Does preventive methylene blue treatment preserve cognition in mice expressing full-length pro-aggregant human Tau?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Tests preventive versus therapeutic methylene blue treatment in AD-related tauopathy models, with cognitive and tau pathology outcomes. Eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "The hallucinated answer claims successful post-onset treatment in full-length Tau mice, directly contradicting its reported ineffectiveness. Preventive treatment preserved cognition in Tau(DeltaK) mice, but neither treatment schedule rescued TauRD(DeltaK) mice. The reference's drug potential remains preclinical; human efficacy and causal mediation by autophagy or proteasome changes were not established."
   }
 }
