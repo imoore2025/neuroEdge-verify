@@ -27,10 +27,10 @@
     "question": "Is self-reported sleep disturbance associated with Alzheimer 's disease risk in men?",
     "difficulty": "hard",
     "category": "disease broadly",
-    "decision": "candidate",
-    "assignment": "fall_broad",
-    "reason": "Examines the association between self-reported sleep disturbance and subsequent Alzheimer's risk in men; does not directly test a biological mechanism or pathway.",
-    "label_concern": "The hallucinated answer substitutes a cardiovascular-risk claim unsupported by the supplied study and does not answer the Alzheimer's-risk question. The reference suggests a possible benefit from improving sleep, but this observational study does not establish an intervention effect or causality."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "AD-relevant observational sleep study, but both answer labels need review for a clean binary factuality evaluation.",
+    "label_concern": "The reference proposes that improving sleep may reduce neurodegenerative risk, but no sleep intervention was tested. Its tentative wording is not an established treatment effect. The hallucinated answer introduces an unassessed cardiovascular claim and does not answer the AD question; the supplied evidence does not establish that claim as false. Preserve original answers pending adjudication under an explicit labeling rule."
   },
   "pqa_artificial:490": {
     "source_subset": "pqa_artificial",
@@ -148,10 +148,10 @@
     "question": "Do public-private partnerships improve health outcomes in individuals with early stage Alzheimer 's disease?",
     "difficulty": "hard",
     "category": "disease broadly",
-    "decision": "candidate",
-    "assignment": "fall_broad",
-    "reason": "Evaluates community dementia detection and comprehensive care consultations delivered through agency partnerships; focuses on patient and caregiver outcomes rather than a biological pathway.",
-    "label_concern": "No apparent label conflict. The hallucinated answer claims improved medication adherence, which is not reported as an assessed outcome. Findings were mixed, including increased caregiver burden, and came from a nonrandomized intervention. The reference's proposed cost-efficiency and alternative-to-pharmacotherapy benefits are not established by the supplied results."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Relevant to AD-related community care, but the accurate answer includes claims not verifiable from the supplied results.",
+    "label_concern": "The hallucinated answer claims improved medication adherence, which was not reported as an assessed outcome. The accurate answer asserts improved incident dementia detection without supporting detection results in the supplied excerpt. Cost efficiency and an alternative to pharmacotherapy are explicitly speculative and were not evaluated. Results were mixed, including increased caregiver burden, in a nonrandomized study. Preserve original answers pending source review."
   },
   "pqa_artificial:2886": {
     "source_subset": "pqa_artificial",
@@ -271,8 +271,8 @@
     "category": "disease broadly",
     "decision": "candidate",
     "assignment": "fall_broad",
-    "reason": "Examines sleep and inflammatory/coagulation markers in older caregivers of people with Alzheimer's disease. Relevant to the broad caregiving scope, rather than an AD biological pathway.",
-    "label_concern": "No apparent label conflict. The hallucinated answer reverses the D-dimer association: lower sleep efficiency was associated with higher D-dimer. Participants were caregivers and controls, not AD patients. Cross-sectional associations do not establish causality; the caregiver-control IL-6 difference reported as p<0.06 does not establish significance at the 0.05 threshold."
+    "reason": "Audit retained: AD caregiving is central to the question and qualifies under the broad Alzheimer's-related scope. Examines caregiver health rather than AD patient pathology.",
+    "label_concern": "The reference's sleep-biomarker associations are supported; its cardiovascular mechanism is explicitly hypothetical. The hallucinated answer reverses the D-dimer association: lower sleep efficiency was associated with higher D-dimer. The caregiver-control IL-6 comparison reported as p<0.06 does not establish significance at 0.05, but separate sleep-related IL-6 associations were significant. Cross-sectional findings do not establish causation or cardiovascular outcomes."
   },
   "pqa_artificial:5621": {
     "source_subset": "pqa_artificial",
@@ -379,10 +379,10 @@
     "question": "Does pGC-1alpha expression decrease in the Alzheimer disease brain as a function of dementia?",
     "difficulty": "hard",
     "category": "mechanism/pathway",
-    "decision": "candidate",
-    "assignment": "winter_pathway",
-    "reason": "Combines human brain expression findings with experimental PGC-1alpha restoration in mouse-derived neurons, examining FoxO3a and nonamyloidogenic APP processing. Also eligible for Fall; Winter use requires graph coverage review.",
-    "label_concern": "The hallucinated answer reverses the reported decrease in PGC-1alpha expression with dementia progression and adds an unestablished compensatory mechanism. The reference overstates the experimental findings: restored expression attenuated hyperglycemia-associated amyloidogenesis in cultured mouse neurons, without establishing prevention or human efficacy."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "AD-relevant mechanistic study, but the paired accurate answer requires review for overstatement before inclusion.",
+    "label_concern": "The hallucinated answer contradicts the observed decrease in PGC-1alpha expression and adds an unestablished compensatory mechanism. However, the accurate answer says preservation precludes amyloidogenic peptide generation, whereas the supplied results demonstrate attenuation of amyloidogenesis after expression restoration in cultured mouse neurons. Human therapeutic efficacy was not established. Preserve the original answers pending adjudication."
   },
   "pqa_artificial:8073": {
     "source_subset": "pqa_artificial",
@@ -401,10 +401,10 @@
     "question": "Does interaction between interleukin-8 and methylenetetrahydrofolate reductase genes modulate Alzheimer 's disease risk?",
     "difficulty": "medium",
     "category": "disease broadly",
-    "decision": "candidate",
-    "assignment": "fall_broad",
-    "reason": "Examines IL-8 and MTHFR genotype associations with Alzheimer's susceptibility in a case-control study, without directly testing the proposed biological pathway.",
-    "label_concern": "No apparent label conflict. The hallucinated answer claims reduced risk, whereas the joint MTHFR 677 TT and IL-8 -251 AA genotypes were associated with increased AD odds (OR 2.512, 95% CI 1.151-5.483). The joint association alone does not establish a formal statistical interaction or causal mechanism; the reference's 'critical role' is overstated."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "AD-relevant genetic association study, but the accurate answer's interaction claim needs verification.",
+    "label_concern": "The hallucinated answer reverses the observed increased AD odds for the joint MTHFR 677 TT and IL-8 -251 AA genotypes (OR 2.512, 95% CI 1.151-5.483). However, the supplied joint association does not establish statistical interaction. The reference uses tentative wording but describes a critical role in AD development beyond the reported association. Check the original interaction analysis before inclusion; preserve both original answers."
   },
   "pqa_artificial:8263": {
     "source_subset": "pqa_artificial",
@@ -457,7 +457,7 @@
     "difficulty": "hard",
     "category": "disease broadly",
     "decision": "candidate",
-    "assignment": "fall_bound",
+    "assignment": "fall_broad",
     "reason": "Prospectively examines hippocampal atrophy as a predictor of cognitive decline in probable Alzheimer's disease and progression to dementia in control and depressed groups.",
     "label_concern": "No apparent label conflict. The hallucinated answer claims significantly faster cognitive decline, whereas no significant difference was found between subjects with and without hippocampal atrophy over approximately two years. The small sample and nonsignificant findings do not establish an absence of predictive value in other populations."
   },
@@ -480,7 +480,7 @@
     "category": "mechanism/pathway",
     "decision": "candidate",
     "assignment": "winter_pathway",
-    "reason": "Experimentally examines exercise effects on tau pathology in P301S mice, including regional tau changes and autophagy protein measurements. Relevant to AD-related tau biology; Winter use requires graph coverage review.",
-    "label_concern": "No apparent label conflict. The hallucinated answer denies spinal-cord effects despite reported reductions in full-length, hyperphosphorylated, and sarkosyl-insoluble AT8 tau there. Reduced hippocampal neurofibrillary tangle accumulation was not established by the supplied results. P301S mice model tauopathy rather than the full pathology of AD."
+    "reason": "Audit retained for Fall under a scope including AD-related experimental tau pathology. Examines exercise effects in P301S tauopathy mice. Winter eligibility remains provisional pending mechanistic relevance and graph coverage review.",
+    "label_concern": "The reference appropriately summarizes regional benefits and qualifies possible late-stage limitations. The hallucinated answer denies spinal-cord effects despite reported tau reductions there and claims reduced hippocampal tangles not established by the supplied results. Reduced hyperphosphorylated tau does not establish fewer tangles. Findings do not establish human treatment efficacy."
   }
 }
