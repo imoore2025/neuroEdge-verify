@@ -126,21 +126,21 @@
     "question": "Does hippocampal laminar distribution of tau relate to Alzheimer 's disease and age of onset?",
     "difficulty": "medium",
     "category": "mechanism/pathway",
-    "decision": "candidate",
-    "assignment": "winter_pathway",
-    "reason": "Examines hippocampal layer-specific phospho-tau deposition and its association with Alzheimer's diagnosis and age of onset, with proposed relevance to trans-synaptic propagation. Also eligible for Fall; Winter use requires graph coverage review.",
-    "label_concern": "No apparent label conflict. Earlier onset was associated with high tau in both IML and OML compared with OML only. The hallucinated answer favors OML and introduces an unsupported OML-versus-IML comparison. The observational findings do not directly demonstrate tau propagation."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "AD-relevant tau distribution study, but the hallucinated answer uses a different layer comparison from the reported results.",
+    "label_concern": "The reference's main association is supported: high tau in both IML and OML was associated with earlier onset compared with high OML only. The hallucinated answer instead compares OML-predominant with IML accumulation. The supplied results do not directly establish that comparison. The AD-diagnosis association also did not remain significant after symptom-duration adjustment. Preserve original answers pending clarification."
   },
   "pqa_artificial:2243": {
     "source_subset": "pqa_artificial",
     "source_row": 2243,
     "question": "Do amyloid and APOE ε4 interact to influence short-term decline in preclinical Alzheimer disease?",
     "difficulty": "easy",
-    "category": "disease broadly",
+    "category": "mechanism/pathway",
     "decision": "candidate",
-    "assignment": "fall_broad",
-    "reason": "Examines the joint association of amyloid burden and APOE epsilon4 status with short-term cognitive decline in clinically normal older adults, rather than directly testing a biological pathway.",
-    "label_concern": "No apparent label conflict. The hallucinated answer introduces CSF inflammatory markers and an inflammation-mediated explanation not established by the supplied study. Findings are observational; the reported immediate-recall p-value does not establish significance at the conventional 0.05 threshold."
+    "assignment": "winter_pathway",
+    "reason": "Provisionally retained for Fall: examines joint amyloid and APOE epsilon4 associations with longitudinal cognitive decline. Winter suitability requires separate mechanistic and graph review.",
+    "label_concern": "The reference's main group-level decline finding is supported for delayed recall and MMSE. The reported immediate-recall p<0.087 does not establish significance at 0.05. Formal amyloid-by-APOE interaction is not demonstrated by the supplied group contrasts and needs source verification. The hallucinated answer introduces unmeasured CSF inflammatory markers and an unestablished inflammation-mediated mechanism."
   },
   "pqa_artificial:2395": {
     "source_subset": "pqa_artificial",
@@ -324,10 +324,10 @@
     "question": "Do interleukin 18 gene polymorphisms predict risk and outcome of Alzheimer 's disease?",
     "difficulty": "hard",
     "category": "disease broadly",
-    "decision": "candidate",
-    "assignment": "fall_broad",
-    "reason": "Examines IL-18 promoter variants associated with Alzheimer's susceptibility and cognitive decline, rather than directly testing an immune mechanism or pathway.",
-    "label_concern": "No apparent label conflict. The hallucinated answer denies the reported associations of -607 CC with increased AD odds and -137 CC with faster cognitive decline. These associations do not establish validated individual prediction or causality. The proposed expression-mediated immune mechanism was not directly tested, and -137 showed Hardy-Weinberg disequilibrium in the patient group."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "AD-relevant genetic association study, but the hallucinated answer's use of prediction creates label ambiguity.",
+    "label_concern": "The study reports associations of -607 CC with AD odds and -137 CC with faster cognitive decline, but does not establish validated predictive performance. Thus 'do not predict' is ambiguous rather than a clean denial of association. The reference explicitly frames its immune mechanism as hypothetical. Preserve original answers pending adjudication."
   },
   "pqa_artificial:6544": {
     "source_subset": "pqa_artificial",
@@ -346,10 +346,10 @@
     "question": "Is small vessel disease , but neither amyloid load nor metabolic deficit , dependent on age at onset in Alzheimer 's disease?",
     "difficulty": "easy",
     "category": "disease broadly",
-    "decision": "candidate",
-    "assignment": "fall_broad",
-    "reason": "Compares small vessel disease, amyloid deposition, and neuronal metabolic deficits between early- and late-onset Alzheimer's groups rather than directly testing a biological pathway.",
-    "label_concern": "No apparent label conflict. The hallucinated answer reverses the findings: late-onset AD had significantly more SVD, while adjusted amyloid and metabolic measures showed no significant group differences. Absence of significant differences does not establish equivalence or a universal absence of age effects. Subtle metabolic differences appeared without SVD adjustment."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "AD-relevant imaging comparison, but the accurate answer overstates nonsignificant group differences.",
+    "label_concern": "The hallucinated answer reverses the reported SVD and adjusted amyloid/metabolic findings. However, the reference categorically states that age at onset does not influence amyloid or metabolic deficits. No significant difference between the selected onset groups does not establish equivalence or absence of influence. Preserve original answers pending adjudication."
   },
   "pqa_artificial:7112": {
     "source_subset": "pqa_artificial",
@@ -412,10 +412,10 @@
     "question": "Does gAB2 gene modify the risk of Alzheimer 's disease in Spanish APOE 4 carriers?",
     "difficulty": "hard",
     "category": "disease broadly",
-    "decision": "candidate",
-    "assignment": "fall_broad",
-    "reason": "Tests replication of a GAB2 marker association with Alzheimer's risk, including APOE-stratified analyses in a Spanish sample, rather than directly examining a biological pathway.",
-    "label_concern": "No apparent label conflict. The hallucinated answer claims significant risk modification and a protective G-allele effect, whereas no significant GAB2 association was detected overall (p>0.17) or in APOE-stratified analyses (p>0.34). Nonsignificant findings do not establish the absence of an effect."
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "AD-relevant replication study, but the accurate answer overstates the absence of a detected association.",
+    "label_concern": "The hallucinated answer claims significant risk modification and a protective G-allele effect not supported by the results. However, the reference categorically states that the marker does not modify risk. Nonsignificant overall and stratified associations do not establish absence of an effect. Preserve original answers pending adjudication."
   },
   "pqa_artificial:8326": {
     "source_subset": "pqa_artificial",
@@ -482,5 +482,192 @@
     "assignment": "winter_pathway",
     "reason": "Audit retained for Fall under a scope including AD-related experimental tau pathology. Examines exercise effects in P301S tauopathy mice. Winter eligibility remains provisional pending mechanistic relevance and graph coverage review.",
     "label_concern": "The reference appropriately summarizes regional benefits and qualifies possible late-stage limitations. The hallucinated answer denies spinal-cord effects despite reported tau reductions there and claims reduced hippocampal tangles not established by the supplied results. Reduced hyperphosphorylated tau does not establish fewer tangles. Findings do not establish human treatment efficacy."
+  },
+  "pqa_artificial:576": {
+    "source_subset": "pqa_artificial",
+    "source_row": 576,
+    "question": "Does infusion of human embryonic kidney cell line conditioned medium reverse kainic acid induced hippocampal damage in mice?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines HEK cells and conditioned medium in kainic-acid-induced hippocampal injury; Alzheimer's appears only as background rather than a directly investigated disease or pathology.",
+    "label_concern": "The hallucinated answer reverses the reported neuroprotective findings by claiming exacerbated damage. The primary concern is scope, not that contradiction. Treatment occurred after KA exposure, so prevention versus reversal of established damage also requires careful interpretation."
+  },
+  "pqa_artificial:613": {
+    "source_subset": "pqa_artificial",
+    "source_row": 613,
+    "question": "Do subtoxic levels of hydrogen peroxide induce brain-derived neurotrophic factor expression to protect PC12 cells?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines H2O2-induced BDNF expression and protection in PC12 cells; Alzheimer's appears only in background motivation.",
+    "label_concern": "The hallucinated answer reverses the observed induction of BDNF expression into inhibition and adds increased oxidative stress sensitivity not established by the supplied results. The reference appropriately qualifies the proposed protective role. Primary concern is AD scope, not label validity."
+  },
+  "pqa_artificial:923": {
+    "source_subset": "pqa_artificial",
+    "source_row": 923,
+    "question": "Does inhibition of ADAM10 promote the clearance of Aβ across the BBB by reducing LRP1 ectodomain shedding?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Directly tests ADAM10-mediated LRP1 shedding and Abeta transport across the BBB using inhibition and endothelial knockout experiments. Eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "The reference supports a role for ADAM10 in LRP1 shedding and BBB Abeta clearance, with therapeutic application explicitly tentative. The hallucinated answer denies demonstrated clearance effects and adds unestablished neprilysin upregulation. Brain Abeta reductions after acute inhibitor treatment were not statistically significant; distinguish these from the transport and clearance findings."
+  },
+  "pqa_artificial:654": {
+    "source_subset": "pqa_artificial",
+    "source_row": 654,
+    "question": "Does low Cerebrospinal Fluid Amyloid-Beta Concentration be Associated with Poorer Delayed Memory Recall in Women?",
+    "difficulty": "hard",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Directly examines AD-related CSF biomarkers and delayed recall, but the hallucinated answer substantially agrees with the reported association.",
+    "label_concern": "The hallucinated answer links higher CSF Abeta to better memory, consistent with the reported positive correlation in women. Its inverse-association wording is ambiguous rather than a clear factual error. The reference's proposed sex difference in AD pathology is tentative and not established by the supplied results."
+  },
+  "pqa_artificial:962": {
+    "source_subset": "pqa_artificial",
+    "source_row": 962,
+    "question": "Does salidroside alleviate cachexia symptoms in mouse models of cancer cachexia via activating mTOR signalling?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines salidroside in cancer-associated cachexia and muscle models; Alzheimer's appears only in background claims about the compound.",
+    "label_concern": "The reference cautiously proposes salidroside for cachexia. The hallucinated answer attributes benefit to NF-kappaB inhibition, which is not established by the supplied evidence. Reported findings concern mTOR-related protein expression; these measurements alone do not establish causal mediation. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:1021": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1021,
+    "question": "Does microRNA-34b mediate hippocampal astrocyte apoptosis in a rat model of recurrent seizures?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines miR-34b-5p and astrocyte apoptosis in recurrent-seizure models; Alzheimer's appears only in background context.",
+    "label_concern": "The hallucinated answer substitutes miR-34a for the experimentally investigated miR-34b-5p and claims primary mediation not established by the supplied evidence. The experiments support miR-34b-5p targeting Bcl-2 and modulating apoptosis, without establishing that other microRNAs have no role. Primary exclusion reason is AD scope."
+  },
+  "pqa_artificial:1382": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1382,
+    "question": "Is the Amyloid Precursor Protein rapidly transported from the Golgi apparatus to the lysosome and where it is processed into beta-amyloid?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Directly investigates AD-related APP trafficking, AP-3, and lysosomal processing, but the hallucinated answer requires verification of its alternative trafficking claims.",
+    "label_concern": "The reference accurately and cautiously summarizes AP-3-mediated lysosomal delivery and a likely lysosomal site of Abeta production. The hallucinated answer substitutes primarily early-endosomal trafficking for the observed rapid Golgi-to-lysosome route, but also allows lysosomal gamma-secretase processing. The supplied results do not establish the falsity of all its broader claims. Verify whether it misrepresents this experiment sufficiently to support the hallucination label."
+  },
+  "pqa_artificial:2530": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2530,
+    "question": "Is gng12 a novel negative regulator of LPS-induced inflammation in the microglial cell line BV-2?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Studies Gng12 in LPS-stimulated BV-2 microglia without directly investigating AD-related pathology.",
+    "label_concern": "The reference reports RNAi effects on nitrite and TNFalpha that are absent from the supplied Knowledge. The hallucinated answer reverses the reference's negative-regulator conclusion and adds unverified LPS dose, duration, percentage changes, and MAPK involvement. Increased inflammatory markers after knockdown could support negative rather than positive regulation. Primary exclusion reason is AD scope; RNAi findings require source verification if reconsidered."
+  },
+  "pqa_artificial:2662": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2662,
+    "question": "Are elevated C-reactive protein levels associated with prevalent dementia in the oldest-old?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion under the current AD-focused scope. Examines CRP and prevalent all-cause dementia in adults aged 90 and older, without an AD-specific outcome analysis.",
+    "label_concern": "No apparent label conflict. The hallucinated answer reverses the observed association: detectable and elevated CRP were associated with increased dementia odds. The reference appropriately distinguishes prevalence from future risk. Significance in women but not men does not alone establish a sex interaction. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:3038": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3038,
+    "question": "Does deletion of aquaporin-4 in APP/PS1 mice exacerbate brain Aβ accumulation and memory deficits?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Directly tests AQP4 deletion in APP/PS1 mice and its effects on amyloid accumulation, cognition, and associated pathology. Eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer reverses the increased Abeta accumulation and worsened cognitive deficits following AQP4 deletion. The reference's therapeutic and inflammatory interpretations are tentative. Only the IL-1beta decrease was significant among the reported cytokines; human treatment efficacy and the precise clearance mechanism are not established by these results alone."
+  },
+  "pqa_artificial:3191": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3191,
+    "question": "Does ethanolic Ginkgo biloba leaf extract prevent renal fibrosis through Akt/mTOR signaling in diabetic nephropathy?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines Ginkgo extract and renal fibrosis in diabetic rats; Alzheimer's appears only in background claims about the extract.",
+    "label_concern": "The hallucinated answer attributes benefit to Nrf2/HO-1 upregulation, which was not examined in the supplied evidence. Reported signaling findings concern reduced Akt/mTOR/p70S6K phosphorylation. These results do not exclude other pathways or independently establish causal mediation. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:3246": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3246,
+    "question": "Does partial-Volume Effect Correction improve Quantitative Analysis of 18F-Florbetaben β-Amyloid PET Scans?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Directly evaluates AD-related amyloid PET quantification, but the hallucinated answer adds a limitation requiring source verification.",
+    "label_concern": "The reference broadly matches improved AD-control discrimination and mesial temporal plaque correlations, with longitudinal utility explicitly tentative. The hallucinated answer adds mild-atrophy overcorrection, masked amyloid, and false negatives not assessed in the supplied results. These claims are unverified rather than directly disproved. Increased Cohen d does not itself establish a statistically significant improvement in diagnostic accuracy."
+  },
+  "pqa_artificial:4104": {
+    "source_subset": "pqa_artificial",
+    "source_row": 4104,
+    "question": "Is amyloid-beta found in drusen from some age-related macular degeneration retinas , but not in drusen from normal retinas?",
+    "difficulty": "easy",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines Abeta-containing drusen in AMD and normal retinas; Alzheimer's brain tissue serves as an antibody-validation control.",
+    "label_concern": "The hallucinated answer contradicts Abeta-positive drusen in four of nine AMD retinas and none of nine normal retinas. Consistent presence in both groups, higher concentrations, and pathogenic roles in both are not established. The reference appropriately leaves causal direction unresolved, although some spatial details exceed the supplied results. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:4365": {
+    "source_subset": "pqa_artificial",
+    "source_row": 4365,
+    "question": "Does selenomethionine prevent degeneration induced by overexpression of wild-type human alpha-synuclein during differentiation of neuroblastoma cells?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Recommend exclusion for insufficient AD relevance. Examines alpha-synuclein overexpression during neuroblastoma-cell differentiation, with AD mentioned only in background context.",
+    "label_concern": "The hallucinated answer reverses the protective interpretation given in the reference. However, the supplied Knowledge says both viability and degenerative changes were reduced, creating an internal inconsistency with that interpretation. Verify the original viability findings if reconsidered. Oxidative stress involvement is proposed rather than directly established. Primary exclusion reason is disease scope."
+  },
+  "pqa_artificial:5049": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5049,
+    "question": "Is apolipoprotein E genotype associated with cognitive impairment in older adults with bipolar disorder?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Directly compares APOE findings in BD and AD, but the accurate answer overstates what the reported comparisons establish about dementia in BD.",
+    "label_concern": "The hallucinated answer claims a significant APOE epsilon4 association with cognitive impairment in BD not demonstrated by the supplied results. However, the reference categorically states that epsilon4 does not impact dementia occurrence in BD. The reported group comparisons do not establish absence of such an effect. Its proposed distinction from AD pathological mechanisms is explicitly hypothetical. Preserve original answers pending verification."
+  },
+  "pqa_artificial:5097": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5097,
+    "question": "Do fructus mume extracts alleviate cognitive impairments in 5XFAD transgenic mice?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Tests Fructus mume effects on memory and hippocampal ChAT in 5XFAD mice. Directly AD-related and eligible for Fall; Winter use requires mechanistic and graph coverage review.",
+    "label_concern": "The reference cautiously proposes therapeutic potential based on an AD mouse model, without establishing human efficacy. The hallucinated answer substitutes significant motor-coordination improvement for the reported memory outcomes. Motor benefit was not established by the supplied tests. Restored ChAT does not alone prove cholinergic mediation."
+  },
+  "pqa_artificial:5291": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5291,
+    "question": "Is increased CSF tau level correlated with decreased lamina cribrosa thickness?",
+    "difficulty": "medium",
+    "category": "disease broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "Directly examines CSF tau and optic nerve structure in AD and healthy participants, but the hallucinated answer substantially agrees with the reported association.",
+    "label_concern": "The hallucinated answer correctly describes higher CSF tau being associated with thinner lamina cribrosa and frames its interpretation tentatively. It reverses the proposed biomarker direction relative to the reference, but this alone does not establish a factual error. Neither clinical biomarker application was validated. Only total tau remained significant in the reported multivariate analysis. Preserve original answers pending adjudication."
   }
 }
