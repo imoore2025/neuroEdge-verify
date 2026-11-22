@@ -1,0 +1,13 @@
+{
+  "pqa_labeled:563": {
+    "source_subset": "pqa_labeled",
+    "source_row": 563,
+    "question": "Memory-provoked rCBF-SPECT as a diagnostic tool in Alzheimer's disease?",
+    "difficulty": "medium",
+    "category": "",
+    "decision": "",
+    "assignment": "",
+    "reason": "",
+    "label_concern": ""
+  }
+}
