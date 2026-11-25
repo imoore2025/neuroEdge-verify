@@ -26,11 +26,11 @@
     "source_row": 320,
     "question": "Is self-reported sleep disturbance associated with Alzheimer 's disease risk in men?",
     "difficulty": "hard",
-    "category": "disease broadly",
+    "category": "disease_broadly",
     "decision": "mentor_review",
     "assignment": "mentor_review",
-    "reason": "AD-relevant observational sleep study, but both answer labels need review for a clean binary factuality evaluation.",
-    "label_concern": "The reference proposes that improving sleep may reduce neurodegenerative risk, but no sleep intervention was tested. Its tentative wording is not an established treatment effect. The hallucinated answer introduces an unassessed cardiovascular claim and does not answer the AD question; the supplied evidence does not establish that claim as false. Preserve original answers pending adjudication under an explicit labeling rule."
+    "reason": "AD-relevant observational sleep study, but the Hallucinated Answer doesn’t match the stated Knowledge and Ground Truth. Needs further review.",
+    "label_concern": "The referenced study proposes that improving sleep may reduce neurodegenerative risk, but the hallucinated answer claims an incorrect/unsupported cardiovascular benefits. Needs Mentor Review."
   },
   "pqa_artificial:490": {
     "source_subset": "pqa_artificial",
