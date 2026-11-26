@@ -1,1 +1,13 @@
-{}
+{
+  "pqa_labeled:563": {
+    "source_subset": "pqa_labeled",
+    "source_row": 563,
+    "question": "Memory-provoked rCBF-SPECT as a diagnostic tool in Alzheimer's disease?",
+    "difficulty": "medium",
+    "category": "disease_broadly",
+    "decision": "mentor_review",
+    "assignment": "mentor_review",
+    "reason": "The study questions whether memory-provoked rCBF-SPECT can be used as a diagnostic tool in Alzheimer's disease. As the question focuses on Alzheimer’s diagnosis, it could be labeled as “disease_broadly”. ",
+    "label_concern": "The Hallucinated Answer claims that MP-SPECT significantly improved detection compared with resting-state scans. The supplied evidence reports findings under memory provocation and at rest, but does not report a direct comparison establishing the claimed improvement. It also fabricates a new supporting source and metric that supports the study’s findings. Need mentor review."
+  }
+}
