@@ -31,5 +31,16 @@
     "assignment": "fall_broad",
     "reason": "This record uses self-reported sleep to help predict AD progression. The Ground Truth doesn’t conflict with Knowledge in that improving sleep quality may help reduce the neurodegenerative risk in older men.",
     "label_concern": "The Hallucinated Answer is unaligned with the knowledge and ground truth. It falsely claims links to increased cardiovascular risks, when cardiovascular symptoms are not stated in the Knowledge and Ground Truth."
+  },
+  "pqa_artificial:490": {
+    "source_subset": "pqa_artificial",
+    "source_row": 490,
+    "question": "Does naringin ameliorate memory deficits in experimental paradigm of Alzheimer 's disease by attenuating mitochondrial dysfunction?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "This record uses self-reported sleep to help predict AD progression. The Ground Truth doesn’t conflict with Knowledge in that improving sleep quality may help reduce the neurodegenerative risk in older men. Regarding the Hallucinated Answer, instead of reporting the specific biochemical pathways measured in the study (oxidative stress and cytokines), the model substituted a completely unverified physiological process (neurogenesis) to explain how cognition improved.",
+    "label_concern": "While the Hallucinated Answer correctly identifies the end result (improved cognitive function in ICV-STZ rats), it attributes that improvement to the wrong cause. It also fabricates a biological mechanism (neurogenesis) that is never mentioned in the provided knowledge or ground truth."
   }
 }
