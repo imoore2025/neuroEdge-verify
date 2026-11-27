@@ -97,5 +97,16 @@
     "assignment": "fall_broad",
     "reason": "The study analyzed how dual tasking affects obstacle crossing while walking in healthy older individuals compared to individuals with Alzheimer's disease (AD). Participants walked barefoot along an 8-meter pathway under randomized conditions (including unobstructed walking and obstacle crossing with dual tasking) while researchers measured their stride. The results showed that both groups behaved similarly by prioritizing stability through a \"posture first\" strategy and reducing attention to executive tasks, though AD strongly influenced walking modifications across different conditions.",
     "label_concern": "The Hallucinated Answer directly contradicted the study's findings and introduced fabricated details. Specifically, it falsely claimed that individuals with Alzheimer's disease face a higher risk when crossing obstacles with dual tasking. In reality, both groups actually behaved similarly by prioritizing stability. Also, its claim that healthy older individuals rely more on visual cues and cognitive planning was completely unsupported by the Knowledge and Ground Truth."
+  },
+  "pqa_artificial:1462": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1462,
+    "question": "Are myeloid microvesicles in cerebrospinal fluid associated with myelin damage and neuronal loss in mild cognitive impairment and Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Researchers analyzed cerebrospinal fluid (CSF) and MRI data from Alzheimer’s disease (AD) patients, mild cognitive impairment (MCI) patients, and healthy controls to investigate the role of CSF myeloid microvesicles (MVs). The study found elevated CSF myeloid MVs in AD and MCI patients, which correlated with Tau levels, white matter tract damage in MCI, and hippocampal atrophy in AD. These findings suggest that in the presence of excess amyloid β1-42, activated hippocampal microglia release MVs that generate neurotoxic and oligodendrotoxic oligomers, propagating the disease through white matter tract damage.",
+    "label_concern": "The Hallucinated Answer conflates distinct clinical outcomes by claiming the process causes both damage types across both conditions, while the Knowledge and Ground Truth associate white matter tract damage with mild cognitive impairment and hippocampal atrophy specifically with AD. Also, it introduces the unsupported term \"neuronal loss\" instead of the actual references to hippocampal atrophy and neurotoxic and oligodendrotoxic oligomers. Last, it omits the essential requirement that excess amyloid β1-42 must be present for this toxicity to occur, while presenting the proposed mechanism of disease propagation as a definitive fact."
   }
 }
