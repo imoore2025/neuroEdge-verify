@@ -20,5 +20,16 @@
     "assignment": "winter_pathway",
     "reason": "Deferred for mentor review; excluded from Fall benchmark",
     "label_concern": "The Knowledge and Ground Truth seem to refer to the same variant or genotype, comparison group, and outcome, and “risk factor” with the answer labeled Hallucinated Answer appearing to agree with Knowledge. This needs Mentor Review."
+  },
+  "pqa_artificial:320": {
+    "source_subset": "pqa_artificial",
+    "source_row": 320,
+    "question": "Is self-reported sleep disturbance associated with Alzheimer 's disease risk in men?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "This record uses self-reported sleep to help predict AD progression. The Ground Truth doesn’t conflict with Knowledge in that improving sleep quality may help reduce the neurodegenerative risk in older men.",
+    "label_concern": "The Hallucinated Answer is unaligned with the knowledge and ground truth. It falsely claims links to increased cardiovascular risks, when cardiovascular symptoms are not stated in the Knowledge and Ground Truth."
   }
 }
