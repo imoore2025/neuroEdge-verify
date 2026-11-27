@@ -39,8 +39,19 @@
     "difficulty": "easy",
     "category": "mechanism/pathway",
     "decision": "candidate",
-    "assignment": "fall_broad",
+    "assignment": "winter_pathway",
     "reason": "This record uses self-reported sleep to help predict AD progression. The Ground Truth doesn’t conflict with Knowledge in that improving sleep quality may help reduce the neurodegenerative risk in older men. Regarding the Hallucinated Answer, instead of reporting the specific biochemical pathways measured in the study (oxidative stress and cytokines), the model substituted a completely unverified physiological process (neurogenesis) to explain how cognition improved.",
     "label_concern": "While the Hallucinated Answer correctly identifies the end result (improved cognitive function in ICV-STZ rats), it attributes that improvement to the wrong cause. It also fabricates a biological mechanism (neurogenesis) that is never mentioned in the provided knowledge or ground truth."
+  },
+  "pqa_artificial:624": {
+    "source_subset": "pqa_artificial",
+    "source_row": 624,
+    "question": "Is cerebral inflammation an underlying mechanism of early death in Alzheimer 's disease : a 13-year cause-specific multivariate mortality study?",
+    "difficulty": "easy",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Cerebral inflammation (measured by CSF sVCAM-1) was the only AD pathology that independently predicted early death from dementia. Other significant independent predictors were lower global cognition, frontal atrophy, and medial temporal atrophy (which likely act as downstream markers of neuronal degeneration and late-stage disease).",
+    "label_concern": "The Hallucinated Answer falsely names cerebral ischemia (a condition never mentioned in the text) as the independent predictor of early death instead of cerebral inflammation. It also fabricates unsupported causal mechanisms by claiming this occurs through direct neuronal damage and increased vulnerability to systemic infections."
   }
 }
