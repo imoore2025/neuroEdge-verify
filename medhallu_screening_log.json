@@ -64,5 +64,16 @@
     "assignment": "fall_broad",
     "reason": "Patients enrolled in Alzheimer's disease clinical trials are systematically younger than the actual population living with the condition. While adults aged 80 and older make up the vast majority of real-world patients, clinical trials overwhelmingly recruit individuals under 80. Moving forward, clinical research must redesign its recruitment strategies to accurately represent the older adults most affected by the disease.",
     "label_concern": "The hallucinated answer falsely claims that older patients, especially those over 85, are well-represented in Alzheimer's clinical trials. In reality, the provided data shows that only 8% of trial participants were 85 or older, leaving the majority demographic of real-world patients severely underrepresented. Also, the answer fabricates recent regulatory policy changes and incentives that are never mentioned in the source text."
+  },
+  "pqa_artificial:1011": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1011,
+    "question": "Does trans-pQTL study identify immune crosstalk between Parkinson and Alzheimer loci?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "The study's Knowledge and Ground Truth are closely tied to Alzheimer's disease because the researchers specifically measured the protein expression of six well-established Alzheimer's-associated myeloid genes (CD33, TREM1, TREM2, TREML2, TYROBP, and PTK2B) using data partially sourced from the Harvard Aging Brain Study. Its primary validated finding shows that a Parkinson's risk variant increases the expression of the Alzheimer's-associated protein CD33, alongside suggestive evidence for PTK2B. Ultimately, the Ground Truth concludes that genetic factors for both conditions converge on overlapping innate immune-mediated mechanisms (specifically the inhibition of myeloid functions) that contribute to neurodegeneration in both diseases.",
+    "label_concern": "The Hallucinated Answer incorrectly claims the study examined 'microglial function' and used the unsupported label 'trans-pQTL study,' whereas the source text only mentions measuring protein expression in peripheral monocytes and myeloid cells. It also directly contradicts the Ground Truth by stating the overlap occurs \"rather than immune crosstalk,\" when the study actually suggests convergence on overlapping innate immune-mediated mechanisms. Finally, it overstates the findings as 'significant genetic overlap' overall, rather than a specific validated association between one Parkinson's risk variant (rs12456492(G)) and the Alzheimer's-associated protein CD33."
   }
 }
