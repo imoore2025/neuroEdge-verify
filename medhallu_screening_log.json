@@ -5,9 +5,20 @@
     "question": "Memory-provoked rCBF-SPECT as a diagnostic tool in Alzheimer's disease?",
     "difficulty": "medium",
     "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "The study questions whether memory-provoked rCBF-SPECT can be used as a diagnostic tool in Alzheimer's disease. As the question focuses on Alzheimer’s diagnosis, it could be labeled as “disease_broadly”.",
+    "label_concern": "The Hallucinated Answer claims that MP-SPECT significantly improved detection compared with resting-state scans. The supplied evidence reports findings under memory provocation and at rest, but does not report a direct comparison establishing the claimed improvement. It also fabricates a new supporting source and metric that supports the study’s findings. Clear contradictions in the Hallucinated Answer can make the pair a strong candidate. It gives me a concrete error to test."
+  },
+  "pqa_artificial:272": {
+    "source_subset": "pqa_artificial",
+    "source_row": 272,
+    "question": "Is rs2070424 of the SOD1 gene associated with risk of Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
     "decision": "mentor_review",
-    "assignment": "mentor_review",
-    "reason": "The study questions whether memory-provoked rCBF-SPECT can be used as a diagnostic tool in Alzheimer's disease. As the question focuses on Alzheimer’s diagnosis, it could be labeled as “disease_broadly”. ",
-    "label_concern": "The Hallucinated Answer claims that MP-SPECT significantly improved detection compared with resting-state scans. The supplied evidence reports findings under memory provocation and at rest, but does not report a direct comparison establishing the claimed improvement. It also fabricates a new supporting source and metric that supports the study’s findings. Need mentor review."
+    "assignment": "winter_pathway",
+    "reason": "Deferred for mentor review; excluded from Fall benchmark",
+    "label_concern": "The Knowledge and Ground Truth seem to refer to the same variant or genotype, comparison group, and outcome, and “risk factor” with the answer labeled Hallucinated Answer appearing to agree with Knowledge. This needs Mentor Review."
   }
 }
