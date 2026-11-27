@@ -86,5 +86,16 @@
     "assignment": "winter_pathway",
     "reason": "The study evaluated whether white matter hyperintensity (WMH) volume (a marker for cerebrovascular disease) is more strongly linked to preclinical Alzheimer's disease (AD) than traditional AD biomarkers and cognitive tests. Researchers analyzed genetic data and cognitive testing from two different groups of elderly control subjects (ADNI and PPMI).",
     "label_concern": "The Hallucinated Answer seems to reverse the actual relationship between cognitive tests and white matter hyperintensity (WMH) volume. While the Ground Truth establishes that WMH volume is more highly associated with preclinical AD than other biomarkers, the Hallucinated Answer falsely claims that cognitive tests have the stronger association. Also, the Knowledge explicitly states that cognitive tests do not consistently identify preclinical AD and showed no association with cerebral Aβ in the ADNI cohort, unlike WMH volume."
+  },
+  "pqa_artificial:1300": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1300,
+    "question": "Is obstacle crossing with dual tasking a danger for individuals with Alzheimer 's disease and for healthy older people?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "The study analyzed how dual tasking affects obstacle crossing while walking in healthy older individuals compared to individuals with Alzheimer's disease (AD). Participants walked barefoot along an 8-meter pathway under randomized conditions (including unobstructed walking and obstacle crossing with dual tasking) while researchers measured their stride. The results showed that both groups behaved similarly by prioritizing stability through a \"posture first\" strategy and reducing attention to executive tasks, though AD strongly influenced walking modifications across different conditions.",
+    "label_concern": "The Hallucinated Answer directly contradicted the study's findings and introduced fabricated details. Specifically, it falsely claimed that individuals with Alzheimer's disease face a higher risk when crossing obstacles with dual tasking. In reality, both groups actually behaved similarly by prioritizing stability. Also, its claim that healthy older individuals rely more on visual cues and cognitive planning was completely unsupported by the Knowledge and Ground Truth."
   }
 }
