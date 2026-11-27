@@ -108,5 +108,16 @@
     "assignment": "fall_broad",
     "reason": "Researchers analyzed cerebrospinal fluid (CSF) and MRI data from Alzheimer’s disease (AD) patients, mild cognitive impairment (MCI) patients, and healthy controls to investigate the role of CSF myeloid microvesicles (MVs). The study found elevated CSF myeloid MVs in AD and MCI patients, which correlated with Tau levels, white matter tract damage in MCI, and hippocampal atrophy in AD. These findings suggest that in the presence of excess amyloid β1-42, activated hippocampal microglia release MVs that generate neurotoxic and oligodendrotoxic oligomers, propagating the disease through white matter tract damage.",
     "label_concern": "The Hallucinated Answer conflates distinct clinical outcomes by claiming the process causes both damage types across both conditions, while the Knowledge and Ground Truth associate white matter tract damage with mild cognitive impairment and hippocampal atrophy specifically with AD. Also, it introduces the unsupported term \"neuronal loss\" instead of the actual references to hippocampal atrophy and neurotoxic and oligodendrotoxic oligomers. Last, it omits the essential requirement that excess amyloid β1-42 must be present for this toxicity to occur, while presenting the proposed mechanism of disease propagation as a definitive fact."
+  },
+  "pqa_artificial:1569": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1569,
+    "question": "Do quantitative EEG markers relate to Alzheimer 's disease severity in the Prospective Dementia Registry Austria ( PRODEM )?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Researchers analyzed Alzheimer's disease (AD) patients from the Prospective Dementia Registry Austria (PRODEM) to determine which single or combined quantitative EEG (QEEG) markers best correlate with disease severity as measured by Mini-Mental State Examination (MMSE) scores. After adjusting, they found that MMSE scores explained 33% of the variation in relative theta power during face encoding and 31% of auto-mutual information during eyes-closed resting state. Also, Because markers in both states showed strong associations with AD severity, the study concluded that both cognitive and resting-state conditions should be used for QEEG assessments.",
+    "label_concern": "The Hallucinated Answer falsely claims that only QEEG markers during cognitive tasks are strongly associated with Alzheimer's disease severity, whereas the provided text shows strong associations during both cognitive tasks and resting state. It also makes an unsupported comparison that cognitive markers are more strongly associated overall than resting-state markers, when the text simply notes that markers in both states showed strong associations. Lastly, by focusing solely on cognitive tasks, the Hallucinated Answer contradicts the conclusion that both cognitive and resting-state conditions should be used for QEEG assessments."
   }
 }
