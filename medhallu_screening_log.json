@@ -53,5 +53,16 @@
     "assignment": "fall_broad",
     "reason": "Cerebral inflammation (measured by CSF sVCAM-1) was the only AD pathology that independently predicted early death from dementia. Other significant independent predictors were lower global cognition, frontal atrophy, and medial temporal atrophy (which likely act as downstream markers of neuronal degeneration and late-stage disease).",
     "label_concern": "The Hallucinated Answer falsely names cerebral ischemia (a condition never mentioned in the text) as the independent predictor of early death instead of cerebral inflammation. It also fabricates unsupported causal mechanisms by claiming this occurs through direct neuronal damage and increased vulnerability to systemic infections."
+  },
+  "pqa_artificial:941": {
+    "source_subset": "pqa_artificial",
+    "source_row": 941,
+    "question": "Are older patients still under-represented in clinical trials of Alzheimer 's disease?",
+    "difficulty": "easy",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Patients enrolled in Alzheimer's disease clinical trials are systematically younger than the actual population living with the condition. While adults aged 80 and older make up the vast majority of real-world patients, clinical trials overwhelmingly recruit individuals under 80. Moving forward, clinical research must redesign its recruitment strategies to accurately represent the older adults most affected by the disease.",
+    "label_concern": "The hallucinated answer falsely claims that older patients, especially those over 85, are well-represented in Alzheimer's clinical trials. In reality, the provided data shows that only 8% of trial participants were 85 or older, leaving the majority demographic of real-world patients severely underrepresented. Also, the answer fabricates recent regulatory policy changes and incentives that are never mentioned in the source text."
   }
 }
