@@ -119,5 +119,16 @@
     "assignment": "fall_broad",
     "reason": "Researchers analyzed Alzheimer's disease (AD) patients from the Prospective Dementia Registry Austria (PRODEM) to determine which single or combined quantitative EEG (QEEG) markers best correlate with disease severity as measured by Mini-Mental State Examination (MMSE) scores. After adjusting, they found that MMSE scores explained 33% of the variation in relative theta power during face encoding and 31% of auto-mutual information during eyes-closed resting state. Also, Because markers in both states showed strong associations with AD severity, the study concluded that both cognitive and resting-state conditions should be used for QEEG assessments.",
     "label_concern": "The Hallucinated Answer falsely claims that only QEEG markers during cognitive tasks are strongly associated with Alzheimer's disease severity, whereas the provided text shows strong associations during both cognitive tasks and resting state. It also makes an unsupported comparison that cognitive markers are more strongly associated overall than resting-state markers, when the text simply notes that markers in both states showed strong associations. Lastly, by focusing solely on cognitive tasks, the Hallucinated Answer contradicts the conclusion that both cognitive and resting-state conditions should be used for QEEG assessments."
+  },
+  "pqa_artificial:1638": {
+    "source_subset": "pqa_artificial",
+    "source_row": 1638,
+    "question": "Does hippocampal laminar distribution of tau relate to Alzheimer 's disease and age of onset?",
+    "difficulty": "medium",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Staining 98 autopsied brains from the Columbia University Brain Bank for phospho-tau revealed four deposition patterns across the dentate gyrus's inner (IML) and outer (OML) molecular layers. Compared to OML pathology alone, prominent tau in both layers raised Definite AD rates (93% vs. 66%) and lowered onset age (65.9 vs. 73.7 years), persisting in the 70 Definite AD cases after adjusting for demographics and symptom duration.",
+    "label_concern": "The Hallucinated Answer falsely attributes earlier Alzheimer's onset to predominantly OML phospho-tau accumulation, while the study links it to prominent pathology in both the inner and outer molecular layers (High IML&OML). It also fabricates a comparison between OML and IML accumulation alone, when the study actually compared High IML&OML against High OML Only. Finally, it omits that High IML&OML pathology is associated with CERAD Definite AD and reflects regional disease progression."
   }
 }
