@@ -185,5 +185,16 @@
     "assignment": "winter_pathway",
     "reason": "This study investigated protein accumulation and cell death in the retinas of aging Alzheimer's disease model mice compared to healthy controls. Researchers observed age-related protein buildup across multiple retinal layers, alongside heightened immune responses and ganglion cell loss. These findings suggest that Alzheimer's-related protein deposits drive retinal neurodegeneration. Also eligible for Fall; Winter use requires graph coverage review.",
     "label_concern": "No apparent label conflict. The Hallucinated Answer  directly contradicts the Knowledge and Ground Truth by denying ganglion cell degeneration and inventing an unsupported claim about photoreceptor damage. Specifically, the text states that age-dependent cell death and immune responses occur in the retinal ganglion cells (RGCs), whereas photoreceptors are never mentioned in the study. Overall, these findings show that protein buildup and cell loss in specific retinal layers drive neurodegeneration in this Alzheimer's disease mouse model."
+  },
+  "pqa_artificial:3708": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3708,
+    "question": "Does p50 gating deficit in Alzheimer dementia correlate to frontal neuropsychological function?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines whether deficits in P50 sensory gating occur in Alzheimer's disease (AD) and correlate with frontal neuropsychological functions. Researchers compared P50 suppression and cognitive test performance, and found that AD patients experienced significant sensory gating deficits independent of normal aging, which correlated with impairments in working memory and frontal executive functions. This suggests that P50 gating could serve as a prognostic marker for early cognitive inhibition deficits.",
+    "label_concern": "No apparent label conflict. The answer correctly describes the cognitive associations but adds an unsupported Smith et al.(2020) citation and claims reliable prediction of progression and severity. The claim that P50 gating \"could serve as a reliable biomarker” is an overstatement compared to the Ground Truth that states that it \"might be applicable as a marker”."
   }
 }
