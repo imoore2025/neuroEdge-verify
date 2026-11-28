@@ -196,5 +196,16 @@
     "assignment": "fall_broad",
     "reason": "Examines whether deficits in P50 sensory gating occur in Alzheimer's disease (AD) and correlate with frontal neuropsychological functions. Researchers compared P50 suppression and cognitive test performance, and found that AD patients experienced significant sensory gating deficits independent of normal aging, which correlated with impairments in working memory and frontal executive functions. This suggests that P50 gating could serve as a prognostic marker for early cognitive inhibition deficits.",
     "label_concern": "No apparent label conflict. The answer correctly describes the cognitive associations but adds an unsupported Smith et al.(2020) citation and claims reliable prediction of progression and severity. The claim that P50 gating \"could serve as a reliable biomarker” is an overstatement compared to the Ground Truth that states that it \"might be applicable as a marker”."
+  },
+  "pqa_artificial:3901": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3901,
+    "question": "Do neural stem cells improve learning and memory in rats with Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Investigated whether transplanting neural stem cells (NSC) engineered to express human nerve growth factor (hNGF) could improve learning and memory in a rat model of Alzheimer's disease (AD). Eligible for Fall; Winter usage also requires graph coverage review.",
+    "label_concern": "No apparent label concern. The Hallucinated Answer claims that unmodified cells improved cognitive function in the animal model. In reality, the Knowledge specifies that unmodified cells failed to survive transplantation. Consequently, the Hallucinated Answer misattributes the therapeutic benefit to the wrong treatment group and ignores the essential role of genetic modification as stated in the Ground Truth."
   }
 }
