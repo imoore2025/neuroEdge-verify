@@ -229,5 +229,16 @@
     "assignment": "fall_broad",
     "reason": "Investigated whether cognitive impairment in older adults with bipolar disorder is linked to the cerebrospinal fluid biomarker profile typically seen in Alzheimer's disease. Researchers measured specific amyloid and tau protein concentrations in spinal fluid samples collected from cognitively impaired bipolar patients, Alzheimer's patients, individuals with amnestic mild cognitive impairment, and healthy older adults. The findings showed that cognitively impaired bipolar patients do not exhibit the Alzheimer's biomarker signature, suggesting their cognitive decline is not driven by the same amyloid and tau-related biological mechanisms.",
     "label_concern": "No apparent label concern. The Hallucinated Answer contradicts both the Knowledge and the Ground Truth in two different ways. One, it claims that cognitive impairment in late-life bipolar disorder (BD) is associated with elevated levels of P-tau similar to Alzheimer's disease (AD). Two, it implies an association with AD pathology."
+  },
+  "pqa_artificial:5077": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5077,
+    "question": "Is serum apolipoprotein E associated with long-term risk of Alzheimer 's disease : The Rotterdam Study?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "In the Rotterdam Study, researchers measured serum apolipoprotein E (apoE) levels in over a thousand older adults and tracked their long-term dementia outcomes. They found that lower serum apoE levels were linked to a higher risk of Alzheimer's disease in the general population, independent of APOE genotype. However, the study concluded that serum apoE offers limited additional value in predicting the disease.",
+    "label_concern": "No apparent label concern. The Hallucinated Answer fabricates key study statistics, reporting a sample size of 7,983 participants instead of 1,042, an exact 15-year follow-up instead of a median of 15.7 years, and a completely invented hazard ratio of 0.69. Additionally, it reverses the study's framing by claiming higher apoE levels offer unsupported \"protective benefits against neurodegeneration,\" rather than stating that lower levels increase Alzheimer's risk. Finally, it omits the Ground Truth's conclusion that serum apoE provides limited additional predictive value."
   }
 }
