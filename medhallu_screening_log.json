@@ -152,5 +152,16 @@
     "assignment": "fall_broad",
     "reason": "The study tests whether early dementia detection and comprehensive care consultations through a two-year intervention called Project Learn MORE (PLM) improved health outcomes for early-stage dementia care receivers and their family caregivers. Ultimately, the program successfully improved community dementia detection, showing that early psychosocial interventions can improve patient- and family-centered outcomes as a potentially cost-efficient alternative to pharmacotherapy.",
     "label_concern": "The Hallucinated Answer is incorrect because it claims the partnerships improve medication adherence, a concept never mentioned in the provided text. Instead, the study evaluated a psychosocial intervention (presented as a potential alternative to drug therapy) that focused on early detection and care consultations. The answer also, the answer overgeneralizes by making a broad claim about all public-private partnerships based on the results of a single regional program."
+  },
+  "pqa_artificial:3180": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3180,
+    "question": "Do serotoninergic antidepressants positively affect platelet ADAM10 expression in patients with Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Because many patients with Alzheimer's disease take antidepressants for associated depression, researchers investigated how these medications affect a specific blood-based biomarker protein. By analyzing proteins extracted from blood platelets, the study found that serotonergic antidepressants positively influence the expression of this protein. Further research is needed to understand the underlying biological mechanisms and determine if these effects also occur in the central nervous system to improve treatments and biomarker studies.",
+    "label_concern": "No apparent label conflict. The hallucinated answer introduces amyloid-beta aggregation and disease progression, neither established by the Knowledge or Ground Truth. The reference appropriately notes that underlying pathology could be AD, FTLD, or both; clinical AD diagnosis does not resolve that uncertainty."
   }
 }
