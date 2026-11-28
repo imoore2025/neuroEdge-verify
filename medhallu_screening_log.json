@@ -262,5 +262,16 @@
     "assignment": "fall_broad",
     "reason": "Examines sleep and inflammatory/coagulation markers in older caregivers of people with Alzheimer's disease. Relevant to the broad caregiving scope, rather than an AD biological pathway.",
     "label_concern": "No apparent label conflict. The hallucinated answer reverses \"the D-dimer association: lower sleep efficiency was associated with higher D-dimer. Participants were caregivers and controls, not AD patients. Cross-sectional associations do not establish causality; the caregiver-control IL-6 difference reported as p<0.06 does not establish significance at the 0.05 threshold."
+  },
+  "pqa_artificial:5621": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5621,
+    "question": "Are select estrogens within the complex formulation of conjugated equine estrogens ( Premarin ) protective against neurodegenerative insults : implications for a composition of estrogen therapy to promote neuronal function and prevent Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines estrogen-specific protection against amyloid and glutamate insults in cultured neurons, alongside computational estrogen-receptor modeling. Potential Winter candidate.",
+    "label_concern": "The answer correctly identifies 17alpha-estradiol and equilin as protective against glutamate-induced membrane damage, but adds ERalpha-specific pathway activation and reduced oxidative stress not demonstrated in the supplied evidence. Check the original paper for these mechanistic claims. The reference's proposed clinical benefits were not established in humans."
   }
 }
