@@ -207,5 +207,16 @@
     "assignment": "winter_pathway",
     "reason": "Investigated whether transplanting neural stem cells (NSC) engineered to express human nerve growth factor (hNGF) could improve learning and memory in a rat model of Alzheimer's disease (AD). Eligible for Fall; Winter usage also requires graph coverage review.",
     "label_concern": "No apparent label concern. The Hallucinated Answer claims that unmodified cells improved cognitive function in the animal model. In reality, the Knowledge specifies that unmodified cells failed to survive transplantation. Consequently, the Hallucinated Answer misattributes the therapeutic benefit to the wrong treatment group and ignores the essential role of genetic modification as stated in the Ground Truth."
+  },
+  "pqa_artificial:4795": {
+    "source_subset": "pqa_artificial",
+    "source_row": 4795,
+    "question": "Does subjective memory decline predict greater rates of clinical progression in preclinical Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Investigated whether self-reported memory decline can predict cognitive changes and disease progression in older adults who have normal cognitive function but exhibit biological markers of preclinical Alzheimer's disease. Researchers found that high levels of subjective memory decline were linked to a significantly faster progression toward mild cognitive impairment or dementia, as well as increased depressive symptoms and reduced volume in a specific brain region. However, because high subjective decline did not correspond with measurable drops in standard memory tests, more sensitive tools may be needed to catch early, subtle cognitive shifts alongside these broader clinical risks.",
+    "label_concern": "No apparent label concern. The Hallucinated Answer does claim an unsupported interaction with SMD to predict clinical progression that neither the Knowledge nor the Knowledge Truth supports. It also omits an important distinction made in the Ground Truth that more sensitive measures may still be needed."
   }
 }
