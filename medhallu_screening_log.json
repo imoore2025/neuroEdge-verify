@@ -218,5 +218,16 @@
     "assignment": "fall_broad",
     "reason": "Investigated whether self-reported memory decline can predict cognitive changes and disease progression in older adults who have normal cognitive function but exhibit biological markers of preclinical Alzheimer's disease. Researchers found that high levels of subjective memory decline were linked to a significantly faster progression toward mild cognitive impairment or dementia, as well as increased depressive symptoms and reduced volume in a specific brain region. However, because high subjective decline did not correspond with measurable drops in standard memory tests, more sensitive tools may be needed to catch early, subtle cognitive shifts alongside these broader clinical risks.",
     "label_concern": "No apparent label concern. The Hallucinated Answer does claim an unsupported interaction with SMD to predict clinical progression that neither the Knowledge nor the Knowledge Truth supports. It also omits an important distinction made in the Ground Truth that more sensitive measures may still be needed."
+  },
+  "pqa_artificial:5004": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5004,
+    "question": "Is cognitive impairment in late-life bipolar disorder associated with Alzheimer 's disease pathological signature in the cerebrospinal fluid?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Investigated whether cognitive impairment in older adults with bipolar disorder is linked to the cerebrospinal fluid biomarker profile typically seen in Alzheimer's disease. Researchers measured specific amyloid and tau protein concentrations in spinal fluid samples collected from cognitively impaired bipolar patients, Alzheimer's patients, individuals with amnestic mild cognitive impairment, and healthy older adults. The findings showed that cognitively impaired bipolar patients do not exhibit the Alzheimer's biomarker signature, suggesting their cognitive decline is not driven by the same amyloid and tau-related biological mechanisms.",
+    "label_concern": "No apparent label concern. The Hallucinated Answer contradicts both the Knowledge and the Ground Truth in two different ways. One, it claims that cognitive impairment in late-life bipolar disorder (BD) is associated with elevated levels of P-tau similar to Alzheimer's disease (AD). Two, it implies an association with AD pathology."
   }
 }
