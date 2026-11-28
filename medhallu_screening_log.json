@@ -251,5 +251,16 @@
     "assignment": "fall_broad",
     "reason": "This study investigates whether magnetic resonance spectroscopy can detect early brain abnormalities in individuals who carry genetic mutations for familial Alzheimer disease before they show any symptoms. By comparing asymptomatic mutation carriers to healthy control subjects, researchers measured specific chemical ratios in the brain to identify signs of early disease progression. The findings demonstrate that measurable metabolic changes occur years prior to the expected onset of symptoms, and the severity of these changes correlates with how close an individual is to developing the condition.",
     "label_concern": "No apparent label concern. The Hallucinated Answer wrongly states that structural brain changes are detectable, whereas the provided Knowledge and Ground Truth specify metabolic changes. There is also a small wording error in the Answer, but the main factual error is substituting \"structural\" for \"metabolic."
+  },
+  "pqa_artificial:5375": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5375,
+    "question": "Is poor sleep associated with higher plasma proinflammatory cytokine interleukin-6 and procoagulant marker fibrin D-dimer in older caregivers of people with Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines sleep and inflammatory/coagulation markers in older caregivers of people with Alzheimer's disease. Relevant to the broad caregiving scope, rather than an AD biological pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer reverses \"the D-dimer association: lower sleep efficiency was associated with higher D-dimer. Participants were caregivers and controls, not AD patients. Cross-sectional associations do not establish causality; the caregiver-control IL-6 difference reported as p<0.06 does not establish significance at the 0.05 threshold."
   }
 }
