@@ -174,5 +174,16 @@
     "assignment": "winter_pathway",
     "reason": "Researchers analyzed a group of patients with clinically diagnosed Alzheimer disease to determine if genetic variations in the progranulin gene contribute to their risk for the condition. They found specific genetic mutations that appear to cause a loss of functional protein, alongside other common genetic patterns linked to an increased risk of the disease. Overall, the findings support a role for this gene in Alzheimer disease, though further research is needed to confirm the exact underlying pathology. Also eligible for Fall; Winter usage needs graph coverage review.",
     "label_concern": "No apparent label conflict. The Hallucinated Answer invents a biological mechanism (the modulation of amyloid-beta peptide aggregation) Also, it falsely claims that progranulin influences the progression of Alzheimer's disease, while the study strictly investigates genetic risk for clinically diagnosed cases. Lastly, it presents this relationship as a definitive fact, ignoring the Ground Truth's wording that the findings are hypothetical and require further investigation."
+  },
+  "pqa_artificial:3660": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3660,
+    "question": "Do amyloid-beta deposits lead to retinal degeneration in a mouse model of Alzheimer disease?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "This study investigated protein accumulation and cell death in the retinas of aging Alzheimer's disease model mice compared to healthy controls. Researchers observed age-related protein buildup across multiple retinal layers, alongside heightened immune responses and ganglion cell loss. These findings suggest that Alzheimer's-related protein deposits drive retinal neurodegeneration. Also eligible for Fall; Winter use requires graph coverage review.",
+    "label_concern": "No apparent label conflict. The Hallucinated Answer  directly contradicts the Knowledge and Ground Truth by denying ganglion cell degeneration and inventing an unsupported claim about photoreceptor damage. Specifically, the text states that age-dependent cell death and immune responses occur in the retinal ganglion cells (RGCs), whereas photoreceptors are never mentioned in the study. Overall, these findings show that protein buildup and cell loss in specific retinal layers drive neurodegeneration in this Alzheimer's disease mouse model."
   }
 }
