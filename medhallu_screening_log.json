@@ -306,5 +306,16 @@
     "assignment": "fall_broad",
     "reason": "Evaluates MRI regional volumes as potential markers for distinguishing mildly impaired patients with probable Alzheimer's dementia from healthy controls.",
     "label_concern": "No apparent label conflict. The hallucinated answer substitutes prediction of future AD onset in mild cognitive impairment for case-control discrimination of existing probable AD. The study included eight patients and seven controls; its 100% sample separation does not establish independently validated diagnostic or prognostic accuracy."
+  },
+  "pqa_artificial:6543": {
+    "source_subset": "pqa_artificial",
+    "source_row": 6543,
+    "question": "Do interleukin 18 gene polymorphisms predict risk and outcome of Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines IL-18 promoter variants associated with Alzheimer's susceptibility and cognitive decline, rather than directly testing an immune mechanism or pathway.",
+    "label_concern": "No apparent label conflict. The hallucinated answer completely denies any link between interleukin 18 gene polymorphisms and Alzheimer's disease. In reality, the study shows that the -607 CC genotype increases the risk of developing Alzheimer's, while the -137 CC genotype is strongly linked to faster cognitive decline. This contradicts the ground truth, which suggests that IL-18 gene variants can cause a dysregulated immune response that plays a crucial role in the disease."
   }
 }
