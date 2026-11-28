@@ -284,5 +284,16 @@
     "assignment": "winter_pathway",
     "reason": "Examines IL-1A genotype and brain microglial load in autopsy-confirmed Alzheimer's disease, including combined genotype findings with APOE epsilon4. Potential Winter candidate.",
     "label_concern": "The answer largely agrees with the reported genotype and microglial-load associations, but attributes them to enhanced IL-1A expression, which was not measured in the supplied methods. Causal mediation and a formal statistical interaction with APOE are not established by the supplied results."
+  },
+  "pqa_artificial:5765": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5765,
+    "question": "Does right prosubiculum amyloid plaque density correlate with anosognosia in Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines regional amyloid plaque pathology associated with anosognosia, with proposed relevance to prosubiculum connections involved in self-appraisal. Also eligible for Fall; Winter use will require further graph coverage review.",
+    "label_concern": "No apparent label conflict. The hallucinated answer changes the supported right-prosubiculum association to the left and adds impaired interhemispheric communication, which was not established. The study supports a regional association."
   }
 }
