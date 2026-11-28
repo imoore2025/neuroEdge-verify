@@ -240,5 +240,16 @@
     "assignment": "fall_broad",
     "reason": "In the Rotterdam Study, researchers measured serum apolipoprotein E (apoE) levels in over a thousand older adults and tracked their long-term dementia outcomes. They found that lower serum apoE levels were linked to a higher risk of Alzheimer's disease in the general population, independent of APOE genotype. However, the study concluded that serum apoE offers limited additional value in predicting the disease.",
     "label_concern": "No apparent label concern. The Hallucinated Answer fabricates key study statistics, reporting a sample size of 7,983 participants instead of 1,042, an exact 15-year follow-up instead of a median of 15.7 years, and a completely invented hazard ratio of 0.69. Additionally, it reverses the study's framing by claiming higher apoE levels offer unsupported \"protective benefits against neurodegeneration,\" rather than stating that lower levels increase Alzheimer's risk. Finally, it omits the Ground Truth's conclusion that serum apoE provides limited additional predictive value."
+  },
+  "pqa_artificial:5340": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5340,
+    "question": "Does mRS show abnormalities before symptoms in familial Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "This study investigates whether magnetic resonance spectroscopy can detect early brain abnormalities in individuals who carry genetic mutations for familial Alzheimer disease before they show any symptoms. By comparing asymptomatic mutation carriers to healthy control subjects, researchers measured specific chemical ratios in the brain to identify signs of early disease progression. The findings demonstrate that measurable metabolic changes occur years prior to the expected onset of symptoms, and the severity of these changes correlates with how close an individual is to developing the condition.",
+    "label_concern": "No apparent label concern. The Hallucinated Answer wrongly states that structural brain changes are detectable, whereas the provided Knowledge and Ground Truth specify metabolic changes. There is also a small wording error in the Answer, but the main factual error is substituting \"structural\" for \"metabolic."
   }
 }
