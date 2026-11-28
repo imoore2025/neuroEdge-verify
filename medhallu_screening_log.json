@@ -163,5 +163,16 @@
     "assignment": "winter_pathway",
     "reason": "Because many patients with Alzheimer's disease take antidepressants for associated depression, researchers investigated how these medications affect a specific blood-based biomarker protein. By analyzing proteins extracted from blood platelets, the study found that serotonergic antidepressants positively influence the expression of this protein. Further research is needed to understand the underlying biological mechanisms and determine if these effects also occur in the central nervous system to improve treatments and biomarker studies.",
     "label_concern": "No apparent label conflict. The hallucinated answer reverses the reported positive influence on platelet ADAM10 expression and adds an unmeasured increase in beta-amyloid formation. The supplied evidence does not establish the underlying mechanism or corresponding effects in the central nervous system."
+  },
+  "pqa_artificial:3621": {
+    "source_subset": "pqa_artificial",
+    "source_row": 3621,
+    "question": "Does genetic variability in progranulin contribute to risk for clinically diagnosed Alzheimer disease?",
+    "difficulty": "medium",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Researchers analyzed a group of patients with clinically diagnosed Alzheimer disease to determine if genetic variations in the progranulin gene contribute to their risk for the condition. They found specific genetic mutations that appear to cause a loss of functional protein, alongside other common genetic patterns linked to an increased risk of the disease. Overall, the findings support a role for this gene in Alzheimer disease, though further research is needed to confirm the exact underlying pathology. Also eligible for Fall; Winter usage needs graph coverage review.",
+    "label_concern": "No apparent label conflict. The Hallucinated Answer invents a biological mechanism (the modulation of amyloid-beta peptide aggregation) Also, it falsely claims that progranulin influences the progression of Alzheimer's disease, while the study strictly investigates genetic risk for clinically diagnosed cases. Lastly, it presents this relationship as a definitive fact, ignoring the Ground Truth's wording that the findings are hypothetical and require further investigation."
   }
 }
