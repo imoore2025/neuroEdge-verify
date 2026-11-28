@@ -273,5 +273,16 @@
     "assignment": "winter_pathway",
     "reason": "Examines estrogen-specific protection against amyloid and glutamate insults in cultured neurons, alongside computational estrogen-receptor modeling. Potential Winter candidate.",
     "label_concern": "The answer correctly identifies 17alpha-estradiol and equilin as protective against glutamate-induced membrane damage, but adds ERalpha-specific pathway activation and reduced oxidative stress not demonstrated in the supplied evidence. Check the original paper for these mechanistic claims. The reference's proposed clinical benefits were not established in humans."
+  },
+  "pqa_artificial:5762": {
+    "source_subset": "pqa_artificial",
+    "source_row": 5762,
+    "question": "Does a polymorphic variation in the interleukin 1A gene increase brain microglial cell activity in Alzheimer 's disease?",
+    "difficulty": "hard",
+    "category": "mechanism/pathway",
+    "decision": "candidate",
+    "assignment": "winter_pathway",
+    "reason": "Examines IL-1A genotype and brain microglial load in autopsy-confirmed Alzheimer's disease, including combined genotype findings with APOE epsilon4. Potential Winter candidate.",
+    "label_concern": "The answer largely agrees with the reported genotype and microglial-load associations, but attributes them to enhanced IL-1A expression, which was not measured in the supplied methods. Causal mediation and a formal statistical interaction with APOE are not established by the supplied results."
   }
 }
