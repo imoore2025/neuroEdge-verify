@@ -130,5 +130,16 @@
     "assignment": "fall_broad",
     "reason": "Staining 98 autopsied brains from the Columbia University Brain Bank for phospho-tau revealed four deposition patterns across the dentate gyrus's inner (IML) and outer (OML) molecular layers. Compared to OML pathology alone, prominent tau in both layers raised Definite AD rates (93% vs. 66%) and lowered onset age (65.9 vs. 73.7 years), persisting in the 70 Definite AD cases after adjusting for demographics and symptom duration.",
     "label_concern": "The Hallucinated Answer falsely attributes earlier Alzheimer's onset to predominantly OML phospho-tau accumulation, while the study links it to prominent pathology in both the inner and outer molecular layers (High IML&OML). It also fabricates a comparison between OML and IML accumulation alone, when the study actually compared High IML&OML against High OML Only. Finally, it omits that High IML&OML pathology is associated with CERAD Definite AD and reflects regional disease progression."
+  },
+  "pqa_artificial:2243": {
+    "source_subset": "pqa_artificial",
+    "source_row": 2243,
+    "question": "Do amyloid and APOE ε4 interact to influence short-term decline in preclinical Alzheimer disease?",
+    "difficulty": "easy",
+    "category": "mechanism/pathway",
+    "decision": "mentor_review",
+    "assignment": "winter_pathway",
+    "reason": "Researchers examine how beta-amyloid and APOE ε4 affect short-term cognitive decline. Over a median follow-up period of 1.49 years, individuals with both high beta-amyloid and APOE ε4+ status showed the greatest decline on memory and mental state assessments compared to all other groups. These findings suggest that beta-amyloid and APOE ε4 interact to accelerate cognitive decline in aging, though longer follow-up periods are needed to fully understand their impact.",
+    "label_concern": "I am not sure if the Hallucinated Answer directly answers the question. While the Ground Truth directly answers the Question (confirming they interact to promote decline during the short follow-up period), the Hallucinated Answer completely omits the interaction effect and the short-term timeframe. Needs Mentor Review"
   }
 }
