@@ -317,5 +317,16 @@
     "assignment": "fall_broad",
     "reason": "Examines IL-18 promoter variants associated with Alzheimer's susceptibility and cognitive decline, rather than directly testing an immune mechanism or pathway.",
     "label_concern": "No apparent label conflict. The hallucinated answer completely denies any link between interleukin 18 gene polymorphisms and Alzheimer's disease. In reality, the study shows that the -607 CC genotype increases the risk of developing Alzheimer's, while the -137 CC genotype is strongly linked to faster cognitive decline. This contradicts the ground truth, which suggests that IL-18 gene variants can cause a dysregulated immune response that plays a crucial role in the disease."
+  },
+  "pqa_artificial:6544": {
+    "source_subset": "pqa_artificial",
+    "source_row": 6544,
+    "question": "Does cholinesterase inhibitor use significantly influence the ability of 123I-FP-CIT imaging to distinguish Alzheimer 's disease from dementia with Lewy bodies?",
+    "difficulty": "hard",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Examines whether cholinesterase inhibitor use affects FP-CIT imaging used to distinguish Alzheimer's disease from dementia with Lewy bodies; focuses on diagnostic imaging and medication effects.",
+    "label_concern": "No apparent label conflict.The Hallucinated Answer  states the exact opposite of the study's actual findings regarding the medication's impact on diagnostic imaging. Specifically, it falsely claims that the treatment alters test results. The Knowledge also shows no meaningful difference between patient groups. Lastly, it invents an unsupported biological mechanism to explain this nonexistent effect."
   }
 }
