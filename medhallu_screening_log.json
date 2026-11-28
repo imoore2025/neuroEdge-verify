@@ -295,5 +295,16 @@
     "assignment": "winter_pathway",
     "reason": "Examines regional amyloid plaque pathology associated with anosognosia, with proposed relevance to prosubiculum connections involved in self-appraisal. Also eligible for Fall; Winter use will require further graph coverage review.",
     "label_concern": "No apparent label conflict. The hallucinated answer changes the supported right-prosubiculum association to the left and adds impaired interhemispheric communication, which was not established. The study supports a regional association."
+  },
+  "pqa_artificial:6238": {
+    "source_subset": "pqa_artificial",
+    "source_row": 6238,
+    "question": "Do temporal lobe regions on magnetic resonance imaging identify patients with early Alzheimer 's disease?",
+    "difficulty": "medium",
+    "category": "disease_broadly",
+    "decision": "candidate",
+    "assignment": "fall_broad",
+    "reason": "Evaluates MRI regional volumes as potential markers for distinguishing mildly impaired patients with probable Alzheimer's dementia from healthy controls.",
+    "label_concern": "No apparent label conflict. The hallucinated answer substitutes prediction of future AD onset in mild cognitive impairment for case-control discrimination of existing probable AD. The study included eight patients and seven controls; its 100% sample separation does not establish independently validated diagnostic or prognostic accuracy."
   }
 }
